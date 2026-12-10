@@ -1,0 +1,9 @@
+{
+  "expected_sources": 100,
+  "discovered_sources": 100,
+  "compiled_pdfs": 100,
+  "failed": 0,
+  "total_pdf_pages": 100,
+  "index_sha256": "b991070bb74cb22877da9210587434004c0b4c581b0051771beb153e592d51d3",
+  "status": "verified"
+}

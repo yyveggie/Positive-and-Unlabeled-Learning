@@ -1,0 +1,106 @@
+record_id,bibtex_key,year,first_author,title,review_stratum,evidence_role,publication_status
+S001,bekker2020survey,2020,Bekker,Learning from positive and unlabeled data: a survey,Surveys and reviews,Secondary synthesis,Journal
+S002,jaskie2022book,2022,Jaskie,Positive Unlabeled Learning,Surveys and reviews,Secondary synthesis,Book
+S003,gong2022idpu-survey,2022,Gong,A recent survey on instance-dependent positive and unlabeled learning,Surveys and reviews,Secondary synthesis,Journal
+S004,saunders2022evaluation,2022,Saunders,Evaluating the predictive performance of positive-unlabelled classifiers: a brief critical review and practical recommendations for improvement,Surveys and reviews,Secondary synthesis,Journal
+S005,liu2002sem,2002,Liu,Partially supervised classification of text documents,Classical: two-step,Primary method,Conference
+S006,li2003rocsvm,2003,Li,Learning to classify texts using positive and unlabeled data,Classical: two-step,Primary method,Conference
+S007,yu2004pebl,2004,Yu,{PEBL}: web page classification without negative examples,Classical: two-step,Primary method,Journal
+S008,li2005aem,2005,Li,Learning from positive and unlabeled examples with different data distributions,Classical: two-step,Primary method,Conference
+S009,li2007lgn,2007,Li,Learning to identify unexpected instances in the test set,Classical: two-step,Primary method,Conference
+S010,chaudhari2012mcls,2012,Chaudhari,Learning from positive and unlabelled examples using maximum margin clustering,Classical: two-step,Primary method,Conference
+S011,liu2014ccrne,2014,Liu,Clustering-based method for positive and unlabeled text categorization enhanced by improved {TFIDF},Classical: two-step,Primary method,Journal
+S012,ienco2016pulce,2016,Ienco,Positive and unlabeled learning in categorical data,Classical: two-step,Primary method,Journal
+S013,basile2018gpu,2018,Basile,Density estimators for positive-unlabeled learning,Classical: two-step,Primary method,Conference
+S014,he2018pgpu,2018,He,Instance-dependent {PU} learning by {Bayesian} optimal relabeling,Classical: two-step,Primary method,Preprint
+S015,yu2007pepuc,2007,Yu,{PE-PUC}: a graph based {PU}-learning approach for text classification,Classical: two-step,Primary method,Conference
+S016,zhang2009knnrn,2009,Zhang,Reliable negative extracting based on {kNN} for learning from positive and unlabeled examples,Classical: two-step,Primary method,Journal
+S017,li2010crsvm,2010,Li,Negative training data can be harmful to text classification,Classical: two-step,Primary method,Conference
+S018,liu2003biasedsvm,2003,Liu,Building text classifiers using positive and unlabeled examples,Classical: biased learning,Primary method,Conference
+S019,lee2003wlr,2003,Lee,Learning with positive and unlabeled examples using weighted logistic regression,Classical: biased learning,Primary method,Conference
+S020,sellamanickam2011rsvm,2011,Sellamanickam,A pairwise ranking based approach to learning with positive and unlabeled examples,Classical: biased learning,Primary method,Conference
+S021,shao2015luhc,2015,Shao,Laplacian unit-hyperplane learning from positive and unlabeled examples,Classical: biased learning,Primary method,Journal
+S022,ke2018global,2018,Ke,Global and local learning from positive and unlabeled examples,Classical: biased learning,Primary method,Journal
+S023,hsieh2015mc,2015,Hsieh,{PU} learning for matrix completion,Classical: biased learning,Primary method,Conference
+S024,mordelet2014bagging,2014,Mordelet,A bagging {SVM} to learn from positive and unlabeled examples,Classical: biased learning,Primary method,Journal
+S025,claesen2015resvm,2015,Claesen,A robust ensemble approach to learn from positive and unlabeled data using {SVM} base models,Classical: biased learning,Primary method,Journal
+S026,wang2026ucpual,2026,Wang,{UC-PUAL}: a universally consistent classifier of positive-unlabelled data,Classical: biased learning,Primary method,Journal
+S027,elkan2001costsensitive,2001,Elkan,The foundations of cost-sensitive learning,Classical: prior incorporation,General supporting source,Conference
+S028,elkan2008learning,2008,Elkan,Learning classifiers from only positive and unlabeled data,Classical: prior incorporation,Method or foundation,Conference
+S029,denis2005posc45,2005,Denis,Learning from positive and unlabeled examples,Classical: prior incorporation,Method or foundation,Journal
+S030,denis2003cotraining,2003,Denis,Text classification and co-training from positive and unlabeled examples,Classical: prior incorporation,Method or foundation,Conference
+S031,calvo2007pnb,2007,Calvo,Learning {Bayesian} classifiers from positive and unlabeled examples,Classical: prior incorporation,Method or foundation,Journal
+S032,ward2009em,2009,Ward,Presence-only data and the {EM} algorithm,Classical: prior incorporation,Method or foundation,Journal
+S033,duplessis2014analysis,2014,du Plessis,Analysis of learning from positive and unlabeled data,Risk estimation,Method or theory,Conference
+S034,duplessis2015convex,2015,du Plessis,Convex formulation for learning from positive and unlabeled data,Risk estimation,Method or theory,Conference
+S035,kiryo2017nnpu,2017,Kiryo,Positive-unlabeled learning with non-negative risk estimator,Risk estimation,Method or theory,Conference
+S036,su2021imbpu,2021,Su,Positive-unlabeled learning from imbalanced data,Risk estimation,Method or theory,Conference
+S037,zhao2022distpu,2022,Zhao,{Dist-PU}: positive-unlabeled learning from a label distribution perspective,Risk estimation,Method or theory,Conference
+S038,jiang2023lda,2023,Jiang,Positive-unlabeled learning with label distribution alignment,Risk estimation,Method or theory,Journal
+S039,li2024cpbf,2024,Li,Positive and unlabeled learning with controlled probability boundary fence,Risk estimation,Method or theory,Conference
+S040,li2025balance,2025,Li,Balancing positive and negative classification error rates in positive-unlabeled learning,Risk estimation,Method or theory,Conference
+S041,wilton2022puet,2022,Wilton,Positive-unlabeled learning using random forests via recursive greedy risk minimization,Risk estimation,Method or theory,Conference
+S042,li2009stream,2009,Li,Positive unlabeled learning for data stream classification,Risk estimation,Method or theory,Conference
+S043,chang2016stream,2016,Chang,Positive-unlabeled learning in streaming networks,Risk estimation,Method or theory,Conference
+S044,chen2020vpu,2020,Chen,A variational approach for learning from positive and unlabeled data,Risk estimation,Method or theory,Conference
+S045,hu2021pan,2021,Hu,Predictive adversarial learning from positive and unlabeled data,Risk estimation,Method or theory,Conference
+S046,wang2023holistic,2023,Wang,Beyond myopia: learning from positive and unlabeled data through holistic predictive trends,Risk estimation,Method or theory,Conference
+S047,hammoudeh2020apu,2020,Hammoudeh,Learning from positive and unlabeled data with arbitrary positive shift,Risk estimation,Method or theory,Conference
+S048,gong2021ldce,2021,Gong,Loss decomposition and centroid estimation for positive and unlabeled learning,Risk estimation,Method or theory,Journal
+S049,zhu2026puka,2026,Zhu,Learning from positive and unlabeled data via kernel alignment approach,Risk estimation,Method or theory,Journal
+S050,blanchard2010ssnd,2010,Blanchard,Semi-supervised novelty detection,Class-prior estimation,Estimator or theory,Journal
+S051,liu2016importance,2016,Liu,Classification with noisy labels by importance reweighting,Class-prior estimation,Estimator or theory,Journal
+S052,northcutt2017rankpruning,2017,Northcutt,Learning with confident examples: rank pruning for robust classification with noisy labels,Class-prior estimation,Estimator or theory,Conference
+S053,duplessis2014prior,2014,du Plessis,Class prior estimation from positive and unlabeled data,Class-prior estimation,Estimator or theory,Journal
+S054,duplessis2015penalized,2015,du Plessis,Class-prior estimation for learning from positive and unlabeled data,Class-prior estimation,Estimator or theory,Conference
+S055,scott2015rate,2015,Scott,"A rate of convergence for mixture proportion estimation, with application to learning from noisy labels",Class-prior estimation,Estimator or theory,Conference
+S056,jain2016estimating,2016,Jain,Estimating the class prior and posterior from noisy positives and unlabeled data,Class-prior estimation,Estimator or theory,Conference
+S057,ramaswamy2016km,2016,Ramaswamy,Mixture proportion estimation via kernel embeddings of distributions,Class-prior estimation,Estimator or theory,Conference
+S058,bekker2018tice,2018,Bekker,Estimating the class prior in positive and unlabeled data through decision tree induction,Class-prior estimation,Estimator or theory,Conference
+S059,ivanov2020dedpul,2020,Ivanov,{DEDPUL}: difference-of-estimated-densities-based positive-unlabeled learning,Class-prior estimation,Estimator or theory,Conference
+S060,garg2021bbe,2021,Garg,Mixture proportion estimation and {PU} learning: a modern approach,Class-prior estimation,Estimator or theory,Conference
+S061,yao2022recpe,2022,Yao,Rethinking class-prior estimation for positive-unlabeled learning,Class-prior estimation,Estimator or theory,Conference
+S062,mielniczuk2025priorshift,2026,Mielniczuk,Prior shift estimation for positive unlabeled data through the lens of kernel embedding,Class-prior estimation,Estimator or theory,Conference
+S063,kumar2024pulsnar,2024,Kumar,{PULSNAR}: positive unlabeled learning selected not at random -- class proportion estimation without the selected-completely-at-random assumption,Class-prior estimation,Estimator or theory,Journal
+S064,chang2020capu,2020,Chang,Positive unlabeled learning with class prior approximation,Class-prior estimation,Estimator or theory,Conference
+S065,kato2019pusb,2019,Kato,Learning from positive and unlabeled data with a selection bias,Beyond SCAR,Mechanism or theory,Conference
+S066,bekker2019sarem,2019,Bekker,Beyond the selected completely at random assumption for learning from positive and unlabeled data,Beyond SCAR,Mechanism or theory,Conference
+S067,gerych2022propensity,2022,Gerych,Recovering the propensity score from biased positive unlabeled data,Beyond SCAR,Mechanism or theory,Conference
+S068,gong2021idpu,2021,Gong,Instance-dependent positive and unlabeled learning with labeling bias estimation,Beyond SCAR,Mechanism or theory,Journal
+S069,wang2023pue,2023,Wang,{PUe}: biased positive-unlabeled learning enhancement by causal inference,Beyond SCAR,Mechanism or theory,Conference
+S070,teisseyre2024scartest,2024,Teisseyre,Verifying the selected completely at random assumption in positive-unlabeled learning,Beyond SCAR,Mechanism or theory,Conference
+S071,coudray2023sar,2023,Coudray,Risk bounds for positive-unlabeled learning under the selected at random assumption,Beyond SCAR,Mechanism or theory,Journal
+S072,li2022p3mix,2022,Li,Who is your right mixup partner in positive and unlabeled learning,Modern paradigms,Method or new setting,Conference
+S073,tang2022puda,2022,Tang,Positive-unlabeled learning with adversarial data augmentation for knowledge graph completion,Modern paradigms,Method or new setting,Conference
+S074,chen2020selfpu,2020,Chen,{Self-PU}: self boosted and calibrated positive-unlabeled training,Modern paradigms,Method or new setting,Conference
+S075,luo2021pulns,2021,Luo,{PULNS}: positive-unlabeled learning with effective negative sample selector,Modern paradigms,Method or new setting,Conference
+S076,zhu2023robustpu,2023,Zhu,Robust positive-unlabeled learning via noise negative sample self-correction,Modern paradigms,Method or new setting,Conference
+S077,wang2024pspu,2024,Wang,{PSPU}: enhanced positive and unlabeled learning by leveraging pseudo supervision,Modern paradigms,Method or new setting,Conference
+S078,chapel2020pot,2020,Chapel,Partial optimal transport with applications on positive-unlabeled learning,Modern paradigms,Method or new setting,Conference
+S079,acharya2024pucl,2024,Acharya,Understanding contrastive representation learning from positive unlabeled ({PU}) data,Modern paradigms,Method or new setting,Preprint
+S080,zhao2026ncpu,2026,Zhao,Noisy-pair robust representation alignment for positive-unlabeled learning,Modern paradigms,Method or new setting,Conference
+S081,sevetlidis2025angular,2025,Sevetlidis,Angular regularization for positive-unlabeled learning on the hypersphere,Modern paradigms,Method or new setting,Journal
+S082,hou2018genpu,2018,Hou,Generative adversarial positive-unlabelled learning,Modern paradigms,Method or new setting,Conference
+S083,chiaroni2018gan,2018,Chiaroni,Learning with a generative adversarial network from a positive unlabeled dataset for image classification,Modern paradigms,Method or new setting,Conference
+S084,takahashi2025diffusion,2025,Takahashi,Positive-unlabeled diffusion models for preventing sensitive data generation,Modern paradigms,Method or new setting,Conference
+S085,zhang2026llmjudge,2026,Zhang,Quantifying and auditing {LLM} evaluation via positive-unlabeled learning,Modern paradigms,Method or new setting,Preprint
+S086,lin2022fedpu,2022,Lin,Federated learning with positive and unlabeled data,Modern paradigms,Method or new setting,Conference
+S087,ito2023pulse,2023,Ito,Audio signal enhancement with learning from positive and unlabeled data,Modern paradigms,Method or new setting,Conference
+S088,guo2021purification,2021,Guo,Positive-unlabeled data purification in the wild for object detection,Modern paradigms,Method or new setting,Conference
+S089,yuan2025wconpu,2025,Yuan,Weighted contrastive learning with hard negative mining for positive and unlabeled learning,Modern paradigms,Method or new setting,Journal
+S090,wang2025pugan,2025,Wang,On positive-unlabeled classification from corrupted data in {GANs},Modern paradigms,Method or new setting,Journal
+S091,deng2026pgrm,2026,Deng,{PGRM}: positive-unlabeled enhanced recommendation model based on generative adversarial network,Modern paradigms,Method or new setting,Journal
+S092,akujuobi2020tpu,2020,Akujuobi,Temporal positive-unlabeled learning for biomedical hypothesis generation via risk estimation,Graphs and relational,Structured-data method,Conference
+S093,galarraga2015amie,2015,Gal{\'a}rraga,Fast rule mining in ontological knowledge bases with {AMIE+},Graphs and relational,General supporting source,Journal
+S094,wu2024gpl,2024,Wu,Unraveling the impact of heterophilic structures on graph positive-unlabeled learning,Graphs and relational,Structured-data method,Conference
+S095,kim2025pull,2025,Kim,Accurate link prediction for edge-incomplete graphs via {PU} learning,Graphs and relational,Structured-data method,Conference
+S096,keshavarz2024pugnn,2024,Keshavarz,{PU-GNN}: a positive-unlabeled learning method for polypharmacy side-effects detection based on graph neural networks,Graphs and relational,Structured-data method,Journal
+S097,messias2025rewiring,2025,Messias,Graph neural networks for positive and unlabeled learning: a rewiring approach,Graphs and relational,Structured-data method,Journal
+S098,demsar2006,2006,Dem{\v{s}}ar,Statistical comparisons of classifiers over multiple data sets,Evaluation,Evaluation or statistics,Journal
+S099,wang2026bench,2026,Wang,"Accessible, realistic, and fair evaluation of positive-unlabeled learning algorithms",Evaluation,Evaluation or statistics,Conference
+S100,wen2023vul,2023,Wen,When less is enough: positive and unlabeled learning model for vulnerability detection,Applications,Domain exemplar,Conference
+S101,stolfi2023niapu,2023,Stolfi,{NIAPU}: network-informed adaptive positive-unlabeled learning for disease gene identification,Applications,Domain exemplar,Journal
+S102,desloires2022sits,2022,Desloires,Positive unlabelled learning for satellite images' time series analysis: an application to cereal and forest mapping,Applications,Domain exemplar,Journal
+S103,zhao2023taylor,2023,Zhao,Class prior-free positive-unlabeled learning with {Taylor} variational loss for hyperspectral remote sensing imagery,Applications,Domain exemplar,Conference
+S104,lejeune2021seg,2021,Lejeune,A positive/unlabeled approach for the segmentation of medical sequences using point-wise supervision,Applications,Domain exemplar,Journal
+S105,zhou2021pure,2021,Zhou,{PURE}: positive-unlabeled recommendation with generative adversarial network,Applications,Domain exemplar,Conference

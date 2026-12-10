@@ -1,0 +1,3 @@
+path,line_number,event_text,sha256_of_log
+experiments/results/official_run.log,140,Traceback (most recent call last):,d6399cbaaaf11c9192bed9fbf68eb34819aa65ea3b02c1c68d4b2cb7302087f4
+experiments/results/official_run.log,156,IndexError: too many indices for tensor of dimension 0,d6399cbaaaf11c9192bed9fbf68eb34819aa65ea3b02c1c68d4b2cb7302087f4

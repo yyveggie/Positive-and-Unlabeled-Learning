@@ -15,6 +15,7 @@ __pycache__/
 *.aux
 *.log
 !experiments/results/*_run.log
+!reproducibility/generated/pseudocode_logs/*.log
 *.out
 *.toc
 *.blg
@@ -23,13 +24,17 @@ __pycache__/
 *.synctex.gz
 
 paper/
-systematic_review/
+systematic_review/*
+!systematic_review/literature_inventory.csv
+!systematic_review/algorithm_taxonomy_crosswalk.tsv
+!systematic_review/algorithm_taxonomy_audit.tsv
 tools/
 output/
 *.pptx
 R0-Review.txt
 survey-*.md
 *.pdf
+!reproducibility/generated/pseudocode_compiled/*.pdf
 
 experiments/*.md
 !experiments/statistical_analysis_plan.md
@@ -37,10 +42,8 @@ reproducibility/README.md
 reproducibility/CLAIM_EVIDENCE.md
 .backup_before_arxiv_prune/
 
-reproducibility/build_reproducibility_artifacts.py
 reproducibility/create_reviewer_bundle.py
-reproducibility/verify_pseudocode.py
-reproducibility/generated/
+reproducibility/generated/pseudocode_build/
 
 
 experiments/external/

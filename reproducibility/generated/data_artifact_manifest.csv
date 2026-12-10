@@ -1,0 +1,17 @@
+path,role,present,size_bytes,sha256,included_in_core_reviewer_archive,access
+experiments/features/cifar_raw.npz,frozen-representation raw-pixel vector input,1,79783235,2a6232ea78fda673c2905b6171d3c752b3d5b8496ac38b06fea606004e1a988a,0,public source or regenerable cache; checksum supplied
+experiments/features/cifar_clip.npz,frozen CLIP representation,1,38049635,0b208bdd3d684ce8e245d23e1bb4eb1e697820e0d86081803fa2d24a45d524f8,0,public source or regenerable cache; checksum supplied
+experiments/features/news_tfidf.npz,TF-IDF representation,1,34844561,cd72be7b7e90f3ec36385f52ebd7090b3af6a367542cbca7b96308744bce647e,0,public source or regenerable cache; checksum supplied
+experiments/features/news_minilm.npz,frozen MiniLM representation,1,26644082,fcc12a580c0cc2b8c3bdf6a002be757674ba4ecfc961cc3072e4026c255fc56b,0,public source or regenerable cache; checksum supplied
+experiments/features/uniprot_nucleus.npz,static native-PU diagnostic cohort,1,1600075,531b2dd3a64f6699a34b26a80c5e5c3468f40ea64ca1803a5548bb5ff443680e,1,bundled
+experiments/features/native_temporal/debian_vulnerability_temporal.npz,processed prospective Debian cohort,1,1277070,4ebe417dfc7f116061d73cfef381e49235618e3964acfec2c9ccd2d15791e302,1,bundled
+experiments/features/native_temporal/swissprot_nucleus_temporal.npz,processed prospective Swiss-Prot cohort,1,1241476,706b6f893795ef376d42573a316b30e99541364704ff4c03ec86778ea7dd5358,1,bundled
+experiments/features/native_temporal/experiment_protocol.json,frozen prospective boundary protocol,1,2544,9c738a05b6b389e6f34b3503c58c776a735e9bb51c770112c37992bc4770a8b4,1,bundled
+experiments/features/native_temporal/provenance.json,source snapshots and entity-linkage provenance,1,7576,a39ce38bf9b8e806bd90c0fc806a1c7eccc887a2b339c2eceede1fc4b45ce787,1,bundled
+experiments/features/graph/cora.tgz,LINQS graph source archive,1,168052,0d4ed463d1627bb7f3e8420effe8f5545fd492ae8f88dab44ce86cee7b26d7e8,0,public source or regenerable cache; checksum supplied
+experiments/features/graph/citeseer.tgz,LINQS graph source archive,1,359425,b02ee7b5d83130f8fd45b59017a76fdae3e998629a1904c2c5e07343a9664685,0,public source or regenerable cache; checksum supplied
+experiments/features/end_to_end/cifar-10-python.tar.gz,end-to-end CIFAR-10 source archive,0,170498071,6d958be074577803d12ecdefd02955f39262c83c16fe9348329d7fe0b5c001ce,0,public source; absent from the local cache at this build; checksum from an earlier build
+experiments/features/end_to_end/FashionMNIST/raw/train-images-idx3-ubyte.gz,end-to-end Fashion-MNIST source archive,0,26421880,3aede38d61863908ad78613f6a32ed271626dd12800ba2636569512369268a84,0,public source; absent from the local cache at this build; checksum from an earlier build
+experiments/features/end_to_end/FashionMNIST/raw/train-labels-idx1-ubyte.gz,end-to-end Fashion-MNIST source archive,0,29515,a04f17134ac03560a47e3764e11b92fc97de4d1bfaf8ba1a3aa29af54cc90845,0,public source; absent from the local cache at this build; checksum from an earlier build
+experiments/features/end_to_end/FashionMNIST/raw/t10k-images-idx3-ubyte.gz,end-to-end Fashion-MNIST source archive,0,4422102,346e55b948d973a97e58d2351dde16a484bd415d4595297633bb08f03db6a073,0,public source; absent from the local cache at this build; checksum from an earlier build
+experiments/features/end_to_end/FashionMNIST/raw/t10k-labels-idx1-ubyte.gz,end-to-end Fashion-MNIST source archive,0,5148,67da17c76eaffca5446c3361aaab5c3cd6d1c2608764d35dfb1850b086bf8dd5,0,public source; absent from the local cache at this build; checksum from an earlier build

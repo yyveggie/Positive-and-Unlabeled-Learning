@@ -15,7 +15,9 @@ from sklearn.model_selection import train_test_split
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "experiments" / "src"
 GENERATED = ROOT / "reproducibility" / "generated"
+EXPANDED_CACHE = ROOT / "experiments" / "features" / "expanded_cache"
 sys.path.insert(0, str(SRC))
+sys.path.insert(0, str(ROOT / "methods"))
 
 from pu_lib import load_dataset, make_pu
 
@@ -197,11 +199,20 @@ def graph_splits() -> list[dict[str, Any]]:
     return rows
 
 
+VISION_ROOT = ROOT / "experiments" / "features" / "end_to_end"
+
+
+def vision_inputs_present() -> bool:
+    return (VISION_ROOT / "cifar-10-python.tar.gz").exists() and (
+        VISION_ROOT / "FashionMNIST" / "raw"
+    ).is_dir()
+
+
 def vision_draws() -> list[dict[str, Any]]:
     from run_end_to_end_vision_track import make_data
 
     rows = []
-    root = ROOT / "experiments" / "features" / "end_to_end"
+    root = VISION_ROOT
     for dataset in ["cifar10", "fashionmnist"]:
         for seed in [0, 1, 2]:
             p_data, u_data, _, test_data, y_u, backbone = make_data(
@@ -265,12 +276,71 @@ def temporal_cohort_masks() -> list[dict[str, Any]]:
     return rows
 
 
+def expanded_manifests() -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """The 21-task benchmark (experiments/src/run_expanded.py).
+
+    Reads the cached subsamples written by run_expanded.build_cache, repeats
+    the split and SCAR draws of run_expanded.prepare, and hashes the result.
+    """
+    from expanded_data import DATASETS
+
+    split_rows: list[dict[str, Any]] = []
+    draw_rows: list[dict[str, Any]] = []
+    for dataset in DATASETS:
+        for seed in range(5):
+            data = np.load(EXPANDED_CACHE / f"{dataset}_s{seed}.npz")
+            x, y = data["X"], data["y"].astype(int)
+            train, validation, test = stratified_60_20_20(y, seed)
+            split_rows.append({
+                "track_family": "expanded_21_task_60_20_20",
+                "dataset": dataset,
+                "seed": seed,
+                "n_total": len(y),
+                "n_features": x.shape[1],
+                "n_train": len(train),
+                "n_validation": len(validation),
+                "n_test": len(test),
+                "dataset_xy_sha256": array_hash(x, y),
+                "train_order_sha256": array_hash(train),
+                "validation_order_sha256": array_hash(validation),
+                "test_order_sha256": array_hash(test),
+                "split_recipe": "sklearn train_test_split; stratified 60/20/20; random_state=seed twice",
+            })
+            mu, sd = x[train].mean(0), x[train].std(0) + 1e-9
+            x_train, y_train = (x[train] - mu) / sd, y[train]
+            x_validation, y_validation = (x[validation] - mu) / sd, y[validation]
+            for c in [0.1, 0.3, 0.5, 0.7]:
+                train_pu = make_pu(x_train, y_train, c, "scar", seed)
+                validation_pu = make_pu(x_validation, y_validation, c, "scar", seed + 1000)
+                n_hold = max(1, len(train_pu.X_p) // 5)
+                draw_rows.append({
+                    "dataset": dataset,
+                    "c_nominal": c,
+                    "split_seed": seed,
+                    "train_draw_seed": seed,
+                    "validation_draw_seed": seed + 1000,
+                    "alpha_true": f"{train_pu.alpha_true:.12g}",
+                    "n_train_positive": int(y_train.sum()),
+                    "n_train_labeled": len(train_pu.X_p),
+                    "n_labeled_holdout": n_hold,
+                    "train_c_realized": f"{train_pu.c:.12g}",
+                    "train_s_sha256": array_hash(train_pu.s),
+                    "n_validation_positive": int(y_validation.sum()),
+                    "n_validation_labeled": len(validation_pu.X_p),
+                    "validation_c_realized": f"{validation_pu.c:.12g}",
+                    "validation_s_sha256": array_hash(validation_pu.s),
+                })
+    return split_rows, draw_rows
+
+
 def main() -> None:
     split_rows, pu_draw_rows = tabular_manifests()
     split_rows.extend(representation_splits())
     split_rows.extend(static_native_splits())
+    expanded_split_rows, expanded_draw_rows = expanded_manifests()
+    split_rows.extend(expanded_split_rows)
     graph_rows = graph_splits()
-    vision_rows = vision_draws()
+    vision_rows = vision_draws() if vision_inputs_present() else None
     temporal_rows = temporal_cohort_masks()
 
     split_fields = [
@@ -292,12 +362,29 @@ def main() -> None:
         "train_order_sha256", "validation_order_sha256", "test_order_sha256",
         "split_recipe",
     ])
-    write_csv(GENERATED / "vision_pu_draw_manifest.csv", vision_rows, [
-        "dataset", "seed", "c", "backbone", "n_labeled_positive",
-        "n_unlabeled", "n_test", "labeled_train_indices_sha256",
-        "unlabeled_train_indices_sha256", "unlabeled_binary_labels_sha256",
-        "test_indices_labels_sha256", "draw_recipe",
+    write_csv(GENERATED / "expanded_pu_draw_manifest.csv", expanded_draw_rows, [
+        "dataset", "c_nominal", "split_seed", "train_draw_seed",
+        "validation_draw_seed", "alpha_true", "n_train_positive",
+        "n_train_labeled", "n_labeled_holdout", "train_c_realized",
+        "train_s_sha256", "n_validation_positive", "n_validation_labeled",
+        "validation_c_realized", "validation_s_sha256",
     ])
+    vision_path = GENERATED / "vision_pu_draw_manifest.csv"
+    if vision_rows is not None:
+        write_csv(vision_path, vision_rows, [
+            "dataset", "seed", "c", "backbone", "n_labeled_positive",
+            "n_unlabeled", "n_test", "labeled_train_indices_sha256",
+            "unlabeled_train_indices_sha256", "unlabeled_binary_labels_sha256",
+            "test_indices_labels_sha256", "draw_recipe",
+        ])
+        vision_count: int | str = len(vision_rows)
+    elif vision_path.exists():
+        # The raw CIFAR-10 and Fashion-MNIST archives are not in the local
+        # cache; the manifest from the last build that had them is kept.
+        with vision_path.open(newline="", encoding="utf-8") as handle:
+            vision_count = f"{sum(1 for _ in csv.DictReader(handle))} (kept; raw archives absent)"
+    else:
+        raise SystemExit("vision raw archives absent and no earlier vision manifest to keep")
     write_csv(GENERATED / "temporal_cohort_mask_manifest.csv", temporal_rows, [
         "dataset", "model_seeds", "n_entities", "n_t0_positive",
         "n_validation_event", "n_validation_control", "n_test_risk_set",
@@ -309,8 +396,9 @@ def main() -> None:
         "status": "verified",
         "split_rows": len(split_rows),
         "tabular_pu_draw_rows": len(pu_draw_rows),
+        "expanded_pu_draw_rows": len(expanded_draw_rows),
         "graph_split_rewire_rows": len(graph_rows),
-        "vision_pu_draw_rows": len(vision_rows),
+        "vision_pu_draw_rows": vision_count,
         "temporal_cohort_rows": len(temporal_rows),
     }
     (GENERATED / "split_seed_report.json").write_text(

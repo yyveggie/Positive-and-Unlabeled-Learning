@@ -1,0 +1,106 @@
+record_id	bibtex_key	branch_id	subfamily	display_label	record_type
+S001	bekker2020survey	K	Surveys and reviews	Bekker-Davis survey	evidence_source
+S002	jaskie2022book	K	Surveys and reviews	Jaskie-Spanias book	evidence_source
+S003	gong2022idpu-survey	K	Surveys and reviews	Instance-dependent PU survey	evidence_source
+S004	saunders2022evaluation	K	Surveys and reviews	PU evaluation review	evidence_source
+S005	liu2002sem	A	Explicit reliable-example construction	S-EM	predictor_method
+S006	li2003rocsvm	A	Explicit reliable-example construction	Roc-SVM	predictor_method
+S007	yu2004pebl	A	Explicit reliable-example construction	PEBL	predictor_method
+S008	li2005aem	A	Explicit reliable-example construction	A-EM	predictor_method
+S009	li2007lgn	A	Explicit reliable-example construction	LGN	predictor_method
+S010	chaudhari2012mcls	A	Explicit reliable-example construction	MMC-LS-SVM LPU	predictor_method
+S011	liu2014ccrne	A	Explicit reliable-example construction	C-CRNE	predictor_method
+S012	ienco2016pulce	A	Explicit reliable-example construction	Pulce	predictor_method
+S013	basile2018gpu	A	Explicit reliable-example construction	GPU learning	predictor_method
+S014	he2018pgpu	A	Explicit reliable-example construction	PGPU	predictor_method
+S015	yu2007pepuc	A		PE-PUC	predictor_method
+S016	zhang2009knnrn	A		kNN-RN	predictor_method
+S017	li2010crsvm	A		CR-SVM	predictor_method
+S018	liu2003biasedsvm	B	Direct discriminative and ensemble learning	Biased SVM	predictor_method
+S019	lee2003wlr	B	Direct discriminative and ensemble learning	Weighted logistic regression	predictor_method
+S020	sellamanickam2011rsvm	B	Direct discriminative and ensemble learning	RankSVM	predictor_method
+S021	shao2015luhc	B	Direct discriminative and ensemble learning	LUHC	predictor_method
+S022	ke2018global	B	Direct discriminative and ensemble learning	GLLC	predictor_method
+S023	hsieh2015mc	J	Matrix, graph, and relational PU	ShiftMC	setting_method
+S024	mordelet2014bagging	B	Direct discriminative and ensemble learning	Bagging SVM	predictor_method
+S025	claesen2015resvm	B	Direct discriminative and ensemble learning	RESVM	predictor_method
+S026	wang2026ucpual	B	Direct discriminative and ensemble learning	UC-PUAL	predictor_method
+S027	elkan2001costsensitive	K	Evaluation and general support	Cost-sensitive foundation [non-PU]	evidence_source
+S028	elkan2008learning	C	Model, prior, and posterior incorporation	Elkan-Noto correction	predictor_method
+S029	denis2005posc45	C	Model, prior, and posterior incorporation	POSC4.5	predictor_method
+S030	denis2003cotraining	C	Model, prior, and posterior incorporation	PNCT	predictor_method
+S031	calvo2007pnb	C	Model, prior, and posterior incorporation	PTAN	predictor_method
+S032	ward2009em	C	Model, prior, and posterior incorporation	Presence-only EM	predictor_method
+S033	duplessis2014analysis	D	Risk, objective, and output constraints	uPU	estimator_theory
+S034	duplessis2015convex	D	Risk, objective, and output constraints	C-DH	predictor_method
+S035	kiryo2017nnpu	D	Risk, objective, and output constraints	nnPU	predictor_method
+S036	su2021imbpu	D	Risk, objective, and output constraints	ImbalancednnPU	predictor_method
+S037	zhao2022distpu	D	Risk, objective, and output constraints	Dist-PU	predictor_method
+S038	jiang2023lda	D	Risk, objective, and output constraints	PULDA	predictor_method
+S039	li2024cpbf	D	Risk, objective, and output constraints	PUL-CPBF	predictor_method
+S040	li2025balance	D	Risk, objective, and output constraints	DC-PU	predictor_method
+S041	wilton2022puet	D	Risk, objective, and output constraints	PUET	predictor_method
+S042	li2009stream	J	Streaming, temporal, and sequential	LELC	setting_method
+S043	chang2016stream	J	Streaming, temporal, and sequential	SPU	setting_method
+S044	chen2020vpu	D	Risk, objective, and output constraints	VPU	predictor_method
+S045	hu2021pan	D	Risk, objective, and output constraints	PAN	predictor_method
+S046	wang2023holistic	E	Adaptive selection, augmentation, and transport	HolisticPU	predictor_method
+S047	hammoudeh2020apu	J	Shifted, federated, and task variants	abs-PU	setting_method
+S048	gong2021ldce	D		LDCE	predictor_method
+S049	zhu2026puka	D	Risk, objective, and output constraints	PUKA	predictor_method
+S050	blanchard2010ssnd	H	Class-prior, mixture, and noise-rate estimation	SSND	estimator_theory
+S051	liu2016importance	H	Class-prior, mixture, and noise-rate estimation	IWℓ	estimator_theory
+S052	northcutt2017rankpruning	H	Class-prior, mixture, and noise-rate estimation	Rank Pruning	estimator_theory
+S053	duplessis2014prior	H	Class-prior, mixture, and noise-rate estimation	PE direct estimator	estimator_theory
+S054	duplessis2015penalized	H	Class-prior, mixture, and noise-rate estimation	pen-L1	estimator_theory
+S055	scott2015rate	H	Class-prior, mixture, and noise-rate estimation	MPE convergence theory	estimator_theory
+S056	jain2016estimating	H	Class-prior, mixture, and noise-rate estimation	AlphaMax-N	estimator_theory
+S057	ramaswamy2016km	H	Class-prior, mixture, and noise-rate estimation	KM1	estimator_theory
+S058	bekker2018tice	H	Class-prior, mixture, and noise-rate estimation	TIcE	estimator_theory
+S059	ivanov2020dedpul	H	Class-prior, mixture, and noise-rate estimation	DEDPUL	estimator_theory
+S060	garg2021bbe	H	Class-prior, mixture, and noise-rate estimation	BBE	estimator_theory
+S061	yao2022recpe	H	Class-prior, mixture, and noise-rate estimation	ReCPE	estimator_theory
+S062	mielniczuk2025priorshift	H	Class-prior, mixture, and noise-rate estimation	TCPU	estimator_theory
+S063	kumar2024pulsnar	H	Class-prior, mixture, and noise-rate estimation	PULSNAR	estimator_theory
+S064	chang2020capu	H		CAPU	estimator_theory
+S065	kato2019pusb	I	Selection-bias correction and propensity recovery	PUSB	predictor_method
+S066	bekker2019sarem	I	Selection-bias correction and propensity recovery	SAR-EM	predictor_method
+S067	gerych2022propensity	I	Selection-bias correction and propensity recovery	Propensity-score recovery	estimator_theory
+S068	gong2021idpu	I	Selection-bias correction and propensity recovery	LBE	predictor_method
+S069	wang2023pue	I	Selection-bias correction and propensity recovery	PUe	predictor_method
+S070	teisseyre2024scartest	I	SCAR diagnostics and SAR theory	SCAR test	estimator_theory
+S071	coudray2023sar	I	SCAR diagnostics and SAR theory	SAR risk bounds	estimator_theory
+S072	li2022p3mix	E	Adaptive selection, augmentation, and transport	P3Mix	predictor_method
+S073	tang2022puda	J	Matrix, graph, and relational PU	PUDA	setting_method
+S074	chen2020selfpu	E	Adaptive selection, augmentation, and transport	Self-PU	predictor_method
+S075	luo2021pulns	E	Adaptive selection, augmentation, and transport	PULNS	predictor_method
+S076	zhu2023robustpu	E	Adaptive selection, augmentation, and transport	Robust-PU	predictor_method
+S077	wang2024pspu	E	Adaptive selection, augmentation, and transport	PSPU	predictor_method
+S078	chapel2020pot	E	Adaptive selection, augmentation, and transport	partial-W	predictor_method
+S079	acharya2024pucl	F	Representation and metric learning	puCL	predictor_method
+S080	zhao2026ncpu	F	Representation and metric learning	NcPU	predictor_method
+S081	sevetlidis2025angular	F	Representation and metric learning	AngularPU	predictor_method
+S082	hou2018genpu	G	Generative and distribution learning	GenPU	predictor_method
+S083	chiaroni2018gan	G	Generative and distribution learning	PGAN	predictor_method
+S084	takahashi2025diffusion	G	Generative and distribution learning	Positive-unlabeled diffusion model	predictor_method
+S085	zhang2026llmjudge	J	Domain-specific PU methods	PUAudit	application_method
+S086	lin2022fedpu	J	Shifted, federated, and task variants	FedPU	setting_method
+S087	ito2023pulse	J	Domain-specific PU methods	PULSE	application_method
+S088	guo2021purification	E		PU purification	predictor_method
+S089	yuan2025wconpu	F	Representation and metric learning	WConPU	predictor_method
+S090	wang2025pugan	G	Generative and distribution learning	PUGAN	predictor_method
+S091	deng2026pgrm	G	Generative and distribution learning	PGRM	predictor_method
+S092	akujuobi2020tpu	J	Streaming, temporal, and sequential	TRP	setting_method
+S093	galarraga2015amie	K	Evaluation and general support	AMIE+ [non-PU rule mining]	evidence_source
+S094	wu2024gpl	J	Matrix, graph, and relational PU	GPL	setting_method
+S095	kim2025pull	J	Matrix, graph, and relational PU	PULL	setting_method
+S096	keshavarz2024pugnn	J	Matrix, graph, and relational PU	PU-GNN	setting_method
+S097	messias2025rewiring	J	Matrix, graph, and relational PU	PSRB	setting_method
+S098	demsar2006	K	Evaluation and general support	Demšar statistics [support]	evidence_source
+S099	wang2026bench	K	Evaluation and general support	PU benchmark [evaluation]	evidence_source
+S100	wen2023vul	J	Domain-specific PU methods	PILOT	application_method
+S101	stolfi2023niapu	J	Matrix, graph, and relational PU	NIAPU	application_method
+S102	desloires2022sits	J	Streaming, temporal, and sequential	PUL-SITS	application_method
+S103	zhao2023taylor	D	Risk, objective, and output constraints	T-HOneCls	application_method
+S104	lejeune2021seg	J	Domain-specific PU methods	SSnnPU	application_method
+S105	zhou2021pure	G	Generative and distribution learning	PURE	application_method

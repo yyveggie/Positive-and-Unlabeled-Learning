@@ -1,0 +1,9 @@
+{
+  "status": "verified",
+  "split_rows": 155,
+  "tabular_pu_draw_rows": 300,
+  "expanded_pu_draw_rows": 420,
+  "graph_split_rewire_rows": 30,
+  "vision_pu_draw_rows": "6 (kept; raw archives absent)",
+  "temporal_cohort_rows": 2
+}

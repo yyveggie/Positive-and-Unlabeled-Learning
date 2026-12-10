@@ -54,6 +54,27 @@ revision in `reproducibility/upstream_sources.csv`, and
 `reproducibility/fetch_upstream.py` clones them at that revision and applies the
 compatibility patches in `reproducibility/patches/`.
 
+## Released records
+
+`reproducibility/generated/` holds the records the paper cites. The split
+manifests (`split_seed_manifest.csv` and the other `*_manifest.csv` files) hash
+every train, validation and test split and every labeled-positive draw,
+including those of the 21-task benchmark. `result_inventory.csv` lists every
+file in `experiments/results/` with its checksum and row count.
+`failure_degeneracy_log.csv` lists every failed fit, missing planned run and
+degenerate prediction. `upstream_verification.csv` checks each upstream
+checkout against its pinned revision and patch. `pseudocode_compiled/` holds
+the compiled PDF of each document in `algorithms/`, indexed in
+`pseudocode_index.csv`. `reproducibility/build_split_seed_manifests.py`,
+`reproducibility/build_reproducibility_artifacts.py` and
+`reproducibility/verify_pseudocode.py` regenerate these files.
+
+`systematic_review/` holds the review ledger. `literature_inventory.csv` lists
+the 105 included records with year, first author, title, review stratum and
+publication status. `algorithm_taxonomy_crosswalk.tsv` places each record in a
+branch of the paper's taxonomy, and `algorithm_taxonomy_audit.tsv` gives the
+basis for each placement and the check of each method name against its source.
+
 ## Data not tracked here
 
 Derived features are excluded because of their size.

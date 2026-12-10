@@ -1,0 +1,2957 @@
+{
+  "generated_from": "canonical row-level CSVs",
+  "files": {
+    "experiments/results/calib_results.csv": {
+      "rows": 5600,
+      "levels": {
+        "dataset": [
+          "adult",
+          "bank",
+          "breast",
+          "mushroom",
+          "spambase"
+        ],
+        "mechanism": [
+          "sar_attr",
+          "sar_extreme",
+          "sar_gap",
+          "scar"
+        ],
+        "c": [
+          "0.3",
+          "0.5"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "method": [
+          "cvir",
+          "en",
+          "imbpu",
+          "nnpu",
+          "uasn",
+          "upu",
+          "wce"
+        ],
+        "lr": [
+          "0.001",
+          "0.01"
+        ],
+        "wd": [
+          "0.0",
+          "0.0001"
+        ],
+        "alpha_true": [
+          "0.1158",
+          "0.1165",
+          "0.1179",
+          "0.1185",
+          "0.1206",
+          "0.2462",
+          "0.2465",
+          "0.2479",
+          "0.2485",
+          "0.2517",
+          "0.3724",
+          "0.3942",
+          "0.481",
+          "0.4817",
+          "0.4819",
+          "0.4821",
+          "0.4823"
+        ],
+        "alpha_used": {
+          "unique_value_count": 17,
+          "omitted_as_measurement": true
+        },
+        "crit_leeliu": {
+          "unique_value_count": 3992,
+          "omitted_as_measurement": true
+        },
+        "crit_oraclef1": {
+          "unique_value_count": 2757,
+          "omitted_as_measurement": true
+        },
+        "bacc": {
+          "unique_value_count": 2454,
+          "omitted_as_measurement": true
+        },
+        "f1": {
+          "unique_value_count": 2789,
+          "omitted_as_measurement": true
+        },
+        "auc": {
+          "unique_value_count": 1720,
+          "omitted_as_measurement": true
+        },
+        "auprc": {
+          "unique_value_count": 2582,
+          "omitted_as_measurement": true
+        },
+        "f1_bestthr": {
+          "unique_value_count": 2082,
+          "omitted_as_measurement": true
+        },
+        "thr_best": {
+          "unique_value_count": 1995,
+          "omitted_as_measurement": true
+        },
+        "precision": {
+          "unique_value_count": 2318,
+          "omitted_as_measurement": true
+        },
+        "recall": {
+          "unique_value_count": 1414,
+          "omitted_as_measurement": true
+        },
+        "pred_rate": {
+          "unique_value_count": 983,
+          "omitted_as_measurement": true
+        },
+        "ece": {
+          "unique_value_count": 2011,
+          "omitted_as_measurement": true
+        },
+        "brier": {
+          "unique_value_count": 1909,
+          "omitted_as_measurement": true
+        },
+        "secs": {
+          "unique_value_count": 65,
+          "omitted_as_measurement": true
+        }
+      }
+    },
+    "experiments/results/crit_results.csv": {
+      "rows": 7200,
+      "levels": {
+        "dataset": [
+          "adult",
+          "bank",
+          "breast",
+          "mushroom",
+          "spambase"
+        ],
+        "c": [
+          "0.3",
+          "0.5"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "method": [
+          "en",
+          "imbpu",
+          "nnpu",
+          "uasn",
+          "upu",
+          "wce"
+        ],
+        "lr": [
+          "0.001",
+          "0.01"
+        ],
+        "wd": [
+          "0.0",
+          "0.0001"
+        ],
+        "hidden": [
+          "128",
+          "32"
+        ],
+        "epoch": [
+          "10",
+          "25",
+          "50"
+        ],
+        "alpha_true": [
+          "0.1158",
+          "0.1165",
+          "0.1179",
+          "0.1185",
+          "0.1206",
+          "0.2462",
+          "0.2465",
+          "0.2479",
+          "0.2485",
+          "0.2517",
+          "0.3724",
+          "0.3942",
+          "0.481",
+          "0.4817",
+          "0.4819",
+          "0.4821",
+          "0.4823"
+        ],
+        "alpha_hat": {
+          "unique_value_count": 50,
+          "omitted_as_measurement": true
+        },
+        "crit_leeliu": {
+          "unique_value_count": 3977,
+          "omitted_as_measurement": true
+        },
+        "crit_puauc": {
+          "unique_value_count": 1208,
+          "omitted_as_measurement": true
+        },
+        "crit_nnpurisk": {
+          "unique_value_count": 3092,
+          "omitted_as_measurement": true
+        },
+        "crit_f1hat": {
+          "unique_value_count": 3445,
+          "omitted_as_measurement": true
+        },
+        "crit_nnpurisk_true": {
+          "unique_value_count": 2731,
+          "omitted_as_measurement": true
+        },
+        "crit_f1hat_true": {
+          "unique_value_count": 3409,
+          "omitted_as_measurement": true
+        },
+        "crit_oraclef1": {
+          "unique_value_count": 3100,
+          "omitted_as_measurement": true
+        },
+        "bacc": {
+          "unique_value_count": 2754,
+          "omitted_as_measurement": true
+        },
+        "f1": {
+          "unique_value_count": 3103,
+          "omitted_as_measurement": true
+        },
+        "auc": {
+          "unique_value_count": 1823,
+          "omitted_as_measurement": true
+        },
+        "secs": {
+          "unique_value_count": 92,
+          "omitted_as_measurement": true
+        }
+      }
+    },
+    "experiments/results/e3_results.csv": {
+      "rows": 1000,
+      "levels": {
+        "phase": [
+          "e3"
+        ],
+        "dataset": [
+          "adult",
+          "bank",
+          "breast",
+          "mushroom",
+          "spambase"
+        ],
+        "mechanism": [
+          "scar"
+        ],
+        "c": [
+          "0.5"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "method": [
+          "nnpu_x0.5",
+          "nnpu_x0.75",
+          "nnpu_x1.0",
+          "nnpu_x1.25",
+          "nnpu_x1.5",
+          "upu_x0.5",
+          "upu_x0.75",
+          "upu_x1.0",
+          "upu_x1.25",
+          "upu_x1.5"
+        ],
+        "lr": [
+          "0.001",
+          "0.01"
+        ],
+        "wd": [
+          "0.0",
+          "0.0001"
+        ],
+        "hidden": [
+          "64"
+        ],
+        "epoch": [
+          "50"
+        ],
+        "alpha_true": [
+          "0.1158",
+          "0.1165",
+          "0.1179",
+          "0.1185",
+          "0.1206",
+          "0.2462",
+          "0.2465",
+          "0.2479",
+          "0.2485",
+          "0.2517",
+          "0.3724",
+          "0.3942",
+          "0.481",
+          "0.4817",
+          "0.4819",
+          "0.4821",
+          "0.4823"
+        ],
+        "alpha_used": {
+          "unique_value_count": 85,
+          "omitted_as_measurement": true
+        },
+        "crit_leeliu": {
+          "unique_value_count": 675,
+          "omitted_as_measurement": true
+        },
+        "crit_oraclef1": {
+          "unique_value_count": 631,
+          "omitted_as_measurement": true
+        },
+        "bacc": {
+          "unique_value_count": 622,
+          "omitted_as_measurement": true
+        },
+        "f1": {
+          "unique_value_count": 620,
+          "omitted_as_measurement": true
+        },
+        "auc": {
+          "unique_value_count": 667,
+          "omitted_as_measurement": true
+        },
+        "secs": {
+          "unique_value_count": 26,
+          "omitted_as_measurement": true
+        }
+      }
+    },
+    "experiments/results/e4_results.csv": {
+      "rows": 1800,
+      "levels": {
+        "phase": [
+          "e4"
+        ],
+        "dataset": [
+          "adult",
+          "bank",
+          "breast",
+          "mushroom",
+          "spambase"
+        ],
+        "mechanism": [
+          "sar_attr",
+          "sar_extreme",
+          "sar_gap"
+        ],
+        "c": [
+          "0.3",
+          "0.5"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2"
+        ],
+        "method": [
+          "en",
+          "nnpu",
+          "uasn",
+          "upu",
+          "wce"
+        ],
+        "lr": [
+          "0.001",
+          "0.01"
+        ],
+        "wd": [
+          "0.0",
+          "0.0001"
+        ],
+        "hidden": [
+          "64"
+        ],
+        "epoch": [
+          "50"
+        ],
+        "alpha_true": [
+          "0.1158",
+          "0.1179",
+          "0.1206",
+          "0.2462",
+          "0.2479",
+          "0.2517",
+          "0.3724",
+          "0.3942",
+          "0.481",
+          "0.4821",
+          "0.4823"
+        ],
+        "alpha_used": [
+          "0.1158",
+          "0.1179",
+          "0.1206",
+          "0.2462",
+          "0.2479",
+          "0.2517",
+          "0.3724",
+          "0.3942",
+          "0.481",
+          "0.4821",
+          "0.4823"
+        ],
+        "crit_leeliu": {
+          "unique_value_count": 1477,
+          "omitted_as_measurement": true
+        },
+        "crit_oraclef1": {
+          "unique_value_count": 1183,
+          "omitted_as_measurement": true
+        },
+        "bacc": {
+          "unique_value_count": 1164,
+          "omitted_as_measurement": true
+        },
+        "f1": {
+          "unique_value_count": 1219,
+          "omitted_as_measurement": true
+        },
+        "auc": {
+          "unique_value_count": 844,
+          "omitted_as_measurement": true
+        },
+        "secs": [
+          "0.0",
+          "0.1",
+          "0.2",
+          "0.3",
+          "0.4",
+          "0.5",
+          "0.6",
+          "0.7",
+          "0.8",
+          "1.1"
+        ]
+      }
+    },
+    "experiments/results/e5_results.csv": {
+      "rows": 3360,
+      "levels": {
+        "setting": [
+          "fraud",
+          "sweep"
+        ],
+        "dataset": [
+          "adult",
+          "creditcard",
+          "spambase"
+        ],
+        "alpha_target": [
+          "",
+          "0.02",
+          "0.05",
+          "0.1"
+        ],
+        "c": [
+          "0.3",
+          "0.5"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "method": [
+          "bbe_cvir",
+          "bbe_nnpu",
+          "cvir",
+          "distpu_off",
+          "en",
+          "holistic_off",
+          "imbpu",
+          "nnpu",
+          "uasn",
+          "upu",
+          "vpu_off",
+          "wce"
+        ],
+        "lr": [
+          "",
+          "0.001",
+          "0.01"
+        ],
+        "wd": [
+          "",
+          "0.0",
+          "0.0001"
+        ],
+        "cfg": [
+          "",
+          "lr0.0001|lam0.03",
+          "lr0.0001|lam0.1",
+          "lr0.001|warm_epochs10",
+          "lr0.001|warm_epochs20",
+          "lr0.002|warm_epochs10",
+          "lr0.002|warm_epochs20",
+          "lr3e-05|lam0.03",
+          "lr3e-05|lam0.1",
+          "warm_lr0.0005|co_mixup2.0",
+          "warm_lr0.0005|co_mixup5.0",
+          "warm_lr0.001|co_mixup2.0",
+          "warm_lr0.001|co_mixup5.0"
+        ],
+        "alpha_true": [
+          "0.00156",
+          "0.00172",
+          "0.00178",
+          "0.00211",
+          "0.01992",
+          "0.02005",
+          "0.02009",
+          "0.0201",
+          "0.04989",
+          "0.04991",
+          "0.04997",
+          "0.04999",
+          "0.05001",
+          "0.05005",
+          "0.09997",
+          "0.1",
+          "0.10005",
+          "0.10011"
+        ],
+        "alpha_used": {
+          "unique_value_count": 80,
+          "omitted_as_measurement": true
+        },
+        "crit_leeliu": {
+          "unique_value_count": 2006,
+          "omitted_as_measurement": true
+        },
+        "crit_oraclef1": {
+          "unique_value_count": 1521,
+          "omitted_as_measurement": true
+        },
+        "bacc": {
+          "unique_value_count": 1671,
+          "omitted_as_measurement": true
+        },
+        "f1": {
+          "unique_value_count": 1506,
+          "omitted_as_measurement": true
+        },
+        "auc": {
+          "unique_value_count": 2028,
+          "omitted_as_measurement": true
+        },
+        "auprc": {
+          "unique_value_count": 2442,
+          "omitted_as_measurement": true
+        },
+        "f1_bestthr": {
+          "unique_value_count": 1388,
+          "omitted_as_measurement": true
+        },
+        "thr_best": {
+          "unique_value_count": 1532,
+          "omitted_as_measurement": true
+        },
+        "precision": {
+          "unique_value_count": 1373,
+          "omitted_as_measurement": true
+        },
+        "recall": {
+          "unique_value_count": 441,
+          "omitted_as_measurement": true
+        },
+        "pred_rate": {
+          "unique_value_count": 1222,
+          "omitted_as_measurement": true
+        },
+        "ece": {
+          "unique_value_count": 1630,
+          "omitted_as_measurement": true
+        },
+        "brier": {
+          "unique_value_count": 1517,
+          "omitted_as_measurement": true
+        },
+        "secs": {
+          "unique_value_count": 370,
+          "omitted_as_measurement": true
+        }
+      }
+    },
+    "experiments/results/e6_results.csv": {
+      "rows": 1280,
+      "levels": {
+        "task": [
+          "cifar",
+          "news"
+        ],
+        "representation": [
+          "cifar_clip",
+          "cifar_raw",
+          "news_minilm",
+          "news_tfidf"
+        ],
+        "kind": [
+          "pretrained",
+          "raw"
+        ],
+        "c": [
+          "0.3",
+          "0.5"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "method": [
+          "bbe_nnpu",
+          "cvir",
+          "en",
+          "imbpu",
+          "nnpu",
+          "uasn",
+          "upu",
+          "wce"
+        ],
+        "lr": [
+          "0.001",
+          "0.01"
+        ],
+        "wd": [
+          "0.0",
+          "0.0001"
+        ],
+        "alpha_true": [
+          "0.2595",
+          "0.3974"
+        ],
+        "alpha_used": {
+          "unique_value_count": 41,
+          "omitted_as_measurement": true
+        },
+        "crit_leeliu": {
+          "unique_value_count": 1218,
+          "omitted_as_measurement": true
+        },
+        "crit_oraclef1": {
+          "unique_value_count": 1120,
+          "omitted_as_measurement": true
+        },
+        "bacc": {
+          "unique_value_count": 1054,
+          "omitted_as_measurement": true
+        },
+        "f1": {
+          "unique_value_count": 1110,
+          "omitted_as_measurement": true
+        },
+        "auc": {
+          "unique_value_count": 834,
+          "omitted_as_measurement": true
+        },
+        "secs": {
+          "unique_value_count": 98,
+          "omitted_as_measurement": true
+        }
+      }
+    },
+    "experiments/results/end_to_end_vision_track.csv": {
+      "rows": 18,
+      "levels": {
+        "dataset": [
+          "cifar10",
+          "fashionmnist"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2"
+        ],
+        "method": [
+          "holistic_e2e",
+          "nnpu_e2e",
+          "uasn_e2e"
+        ],
+        "backbone": [
+          "HolisticPU-CNN7",
+          "HolisticPU-LeNet"
+        ],
+        "device": [
+          "mps"
+        ],
+        "n_train": [
+          "50000",
+          "60000"
+        ],
+        "n_labeled_positive": [
+          "4000",
+          "4800"
+        ],
+        "n_unlabeled": [
+          "46000",
+          "55200"
+        ],
+        "alpha_unlabeled": [
+          "0.3478260869565217"
+        ],
+        "c": [
+          "0.2"
+        ],
+        "learning_rate": [
+          "0.0015",
+          "0.002"
+        ],
+        "batch_size": [
+          "64"
+        ],
+        "epochs": [
+          "20"
+        ],
+        "warm_epochs": [
+          "0",
+          "8"
+        ],
+        "finetune_epochs": [
+          "0",
+          "12"
+        ],
+        "bacc": {
+          "unique_value_count": 16,
+          "omitted_as_measurement": true
+        },
+        "f1": {
+          "unique_value_count": 15,
+          "omitted_as_measurement": true
+        },
+        "auc": {
+          "unique_value_count": 18,
+          "omitted_as_measurement": true
+        },
+        "auprc": {
+          "unique_value_count": 18,
+          "omitted_as_measurement": true
+        },
+        "f1_bestthr": {
+          "unique_value_count": 18,
+          "omitted_as_measurement": true
+        },
+        "thr_best": {
+          "unique_value_count": 18,
+          "omitted_as_measurement": true
+        },
+        "precision": {
+          "unique_value_count": 15,
+          "omitted_as_measurement": true
+        },
+        "recall": {
+          "unique_value_count": 15,
+          "omitted_as_measurement": true
+        },
+        "pred_rate": {
+          "unique_value_count": 16,
+          "omitted_as_measurement": true
+        },
+        "ece": {
+          "unique_value_count": 18,
+          "omitted_as_measurement": true
+        },
+        "brier": {
+          "unique_value_count": 18,
+          "omitted_as_measurement": true
+        },
+        "selected_positive_rate": [
+          "",
+          "0.2218478260869565",
+          "0.4474782608695652",
+          "0.4886304347826087",
+          "0.5119202898550724",
+          "0.6496920289855073",
+          "0.7952536231884058"
+        ],
+        "selected_positive_f1": [
+          "",
+          "0.1628808630789329",
+          "0.4417848646096289",
+          "0.4895392052394937",
+          "0.5214272085479871",
+          "0.5480537940083097",
+          "0.5757710228533393"
+        ],
+        "secs": {
+          "unique_value_count": 18,
+          "omitted_as_measurement": true
+        },
+        "status": [
+          "ok"
+        ],
+        "error": [
+          ""
+        ]
+      }
+    },
+    "experiments/results/expanded_prior_results.csv": {
+      "rows": 10500,
+      "levels": {
+        "track": [
+          "prior"
+        ],
+        "dataset": [
+          "adult",
+          "avila",
+          "bank",
+          "breast",
+          "cifar10",
+          "concrete",
+          "covertype",
+          "fmnist",
+          "grid",
+          "landsat",
+          "letter",
+          "mnist",
+          "mushroom",
+          "news20",
+          "pageblocks",
+          "segment",
+          "shuttle",
+          "spambase",
+          "splice",
+          "usps",
+          "wine"
+        ],
+        "c": [
+          "0.5"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "method": [
+          "cvir_x0.5",
+          "cvir_x0.75",
+          "cvir_x1.0",
+          "cvir_x1.25",
+          "cvir_x1.5",
+          "dcpu_x0.5",
+          "dcpu_x0.75",
+          "dcpu_x1.0",
+          "dcpu_x1.25",
+          "dcpu_x1.5",
+          "imbpu_x0.5",
+          "imbpu_x0.75",
+          "imbpu_x1.0",
+          "imbpu_x1.25",
+          "imbpu_x1.5",
+          "nnpu_x0.5",
+          "nnpu_x0.75",
+          "nnpu_x1.0",
+          "nnpu_x1.25",
+          "nnpu_x1.5",
+          "upu_x0.5",
+          "upu_x0.75",
+          "upu_x1.0",
+          "upu_x1.25",
+          "upu_x1.5"
+        ],
+        "tier": [
+          "oracle"
+        ],
+        "base": [
+          "cvir",
+          "dcpu",
+          "imbpu",
+          "nnpu",
+          "upu"
+        ],
+        "factor": [
+          "0.5",
+          "0.75",
+          "1.0",
+          "1.25",
+          "1.5"
+        ],
+        "lr": [
+          "0.001",
+          "0.01"
+        ],
+        "wd": [
+          "0.0",
+          "0.0001"
+        ],
+        "hidden": [
+          "64"
+        ],
+        "epoch": [
+          "50"
+        ],
+        "cfg": [
+          ""
+        ],
+        "alpha_true": [
+          "0.10235",
+          "0.11583",
+          "0.11646",
+          "0.11792",
+          "0.11854",
+          "0.12062",
+          "0.21333",
+          "0.21375",
+          "0.21479",
+          "0.21792",
+          "0.21958",
+          "0.24602",
+          "0.24625",
+          "0.24646",
+          "0.24792",
+          "0.24854",
+          "0.25167",
+          "0.29354",
+          "0.29583",
+          "0.30146",
+          "0.30229",
+          "0.30771",
+          "0.35729",
+          "0.36042",
+          "0.36104",
+          "0.36146",
+          "0.36229",
+          "0.37243",
+          "0.3942",
+          "0.39708",
+          "0.3975",
+          "0.39792",
+          "0.40146",
+          "0.40542",
+          "0.40583",
+          "0.40917",
+          "0.41667",
+          "0.41687",
+          "0.41708",
+          "0.41979",
+          "0.42042",
+          "0.42188",
+          "0.42857",
+          "0.44168",
+          "0.47573",
+          "0.47917",
+          "0.48104",
+          "0.48119",
+          "0.48167",
+          "0.48187",
+          "0.48208",
+          "0.48229",
+          "0.48271",
+          "0.48479",
+          "0.485",
+          "0.48604",
+          "0.49042",
+          "0.49083",
+          "0.49208",
+          "0.4925",
+          "0.49333",
+          "0.49458",
+          "0.495",
+          "0.50396",
+          "0.56125",
+          "0.56188",
+          "0.56521",
+          "0.56583",
+          "0.56667"
+        ],
+        "alpha_hat": {
+          "unique_value_count": 105,
+          "omitted_as_measurement": true
+        },
+        "alpha_used": {
+          "unique_value_count": 343,
+          "omitted_as_measurement": true
+        },
+        "thr": [
+          "0.5"
+        ],
+        "crit_leeliu": {
+          "unique_value_count": 8143,
+          "omitted_as_measurement": true
+        },
+        "crit_puauc": {
+          "unique_value_count": 7951,
+          "omitted_as_measurement": true
+        },
+        "crit_nnpurisk": {
+          "unique_value_count": 8556,
+          "omitted_as_measurement": true
+        },
+        "crit_f1hat": {
+          "unique_value_count": 7615,
+          "omitted_as_measurement": true
+        },
+        "val_f1": {
+          "unique_value_count": 7359,
+          "omitted_as_measurement": true
+        },
+        "val_bacc": {
+          "unique_value_count": 7393,
+          "omitted_as_measurement": true
+        },
+        "bacc": {
+          "unique_value_count": 7412,
+          "omitted_as_measurement": true
+        },
+        "f1": {
+          "unique_value_count": 7314,
+          "omitted_as_measurement": true
+        },
+        "auc": {
+          "unique_value_count": 7644,
+          "omitted_as_measurement": true
+        },
+        "auprc": {
+          "unique_value_count": 8470,
+          "omitted_as_measurement": true
+        },
+        "f1_bestthr": {
+          "unique_value_count": 6950,
+          "omitted_as_measurement": true
+        },
+        "thr_best": {
+          "unique_value_count": 5767,
+          "omitted_as_measurement": true
+        },
+        "precision": {
+          "unique_value_count": 6627,
+          "omitted_as_measurement": true
+        },
+        "recall": {
+          "unique_value_count": 4517,
+          "omitted_as_measurement": true
+        },
+        "fnr": {
+          "unique_value_count": 4516,
+          "omitted_as_measurement": true
+        },
+        "fpr": {
+          "unique_value_count": 4548,
+          "omitted_as_measurement": true
+        },
+        "gap": {
+          "unique_value_count": 7599,
+          "omitted_as_measurement": true
+        },
+        "pred_rate": {
+          "unique_value_count": 2535,
+          "omitted_as_measurement": true
+        },
+        "ece": {
+          "unique_value_count": 8505,
+          "omitted_as_measurement": true
+        },
+        "brier": {
+          "unique_value_count": 8411,
+          "omitted_as_measurement": true
+        },
+        "secs": {
+          "unique_value_count": 156,
+          "omitted_as_measurement": true
+        }
+      }
+    },
+    "experiments/results/expanded_results.csv": {
+      "rows": 181440,
+      "levels": {
+        "track": [
+          "main"
+        ],
+        "dataset": [
+          "adult",
+          "avila",
+          "bank",
+          "breast",
+          "cifar10",
+          "concrete",
+          "covertype",
+          "fmnist",
+          "grid",
+          "landsat",
+          "letter",
+          "mnist",
+          "mushroom",
+          "news20",
+          "pageblocks",
+          "segment",
+          "shuttle",
+          "spambase",
+          "splice",
+          "usps",
+          "wine"
+        ],
+        "c": [
+          "0.1",
+          "0.3",
+          "0.5",
+          "0.7"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "method": [
+          "bbe_cvir",
+          "bbe_dcpu",
+          "bbe_distpu_off",
+          "bbe_imbpu",
+          "bbe_nnpu",
+          "bbe_upu",
+          "bpu_sig",
+          "cvir",
+          "dcpu",
+          "distpu_off",
+          "en",
+          "holistic_off",
+          "imbpu",
+          "nnpu",
+          "uasn",
+          "upu",
+          "vpu_off",
+          "wce"
+        ],
+        "tier": [
+          "deployable",
+          "oracle"
+        ],
+        "base": [
+          "bpu_sig",
+          "cvir",
+          "dcpu",
+          "distpu",
+          "en",
+          "holistic",
+          "imbpu",
+          "nnpu",
+          "uasn",
+          "upu",
+          "vpu",
+          "wce"
+        ],
+        "factor": [
+          ""
+        ],
+        "lr": [
+          "0.0001",
+          "0.0005",
+          "0.001",
+          "0.002",
+          "0.01",
+          "3e-05"
+        ],
+        "wd": [
+          "",
+          "0.0",
+          "0.0001"
+        ],
+        "hidden": [
+          "128",
+          "150",
+          "32",
+          "600",
+          "x0.5",
+          "x2.0"
+        ],
+        "epoch": [
+          "10",
+          "12",
+          "15",
+          "25",
+          "30",
+          "50",
+          "6",
+          "60"
+        ],
+        "cfg": [
+          "",
+          "co_mixup2.0",
+          "co_mixup5.0",
+          "lam0.03",
+          "lam0.1",
+          "warm10",
+          "warm20"
+        ],
+        "alpha_true": [
+          "0.10235",
+          "0.11583",
+          "0.11646",
+          "0.11792",
+          "0.11854",
+          "0.12062",
+          "0.21333",
+          "0.21375",
+          "0.21479",
+          "0.21792",
+          "0.21958",
+          "0.24602",
+          "0.24625",
+          "0.24646",
+          "0.24792",
+          "0.24854",
+          "0.25167",
+          "0.29354",
+          "0.29583",
+          "0.30146",
+          "0.30229",
+          "0.30771",
+          "0.35729",
+          "0.36042",
+          "0.36104",
+          "0.36146",
+          "0.36229",
+          "0.37243",
+          "0.3942",
+          "0.39708",
+          "0.3975",
+          "0.39792",
+          "0.40146",
+          "0.40542",
+          "0.40583",
+          "0.40917",
+          "0.41667",
+          "0.41687",
+          "0.41708",
+          "0.41979",
+          "0.42042",
+          "0.42188",
+          "0.42857",
+          "0.44168",
+          "0.47573",
+          "0.47917",
+          "0.48104",
+          "0.48119",
+          "0.48167",
+          "0.48187",
+          "0.48208",
+          "0.48229",
+          "0.48271",
+          "0.48479",
+          "0.485",
+          "0.48604",
+          "0.49042",
+          "0.49083",
+          "0.49208",
+          "0.4925",
+          "0.49333",
+          "0.49458",
+          "0.495",
+          "0.50396",
+          "0.56125",
+          "0.56188",
+          "0.56521",
+          "0.56583",
+          "0.56667"
+        ],
+        "alpha_hat": {
+          "unique_value_count": 413,
+          "omitted_as_measurement": true
+        },
+        "alpha_used": {
+          "unique_value_count": 483,
+          "omitted_as_measurement": true
+        },
+        "thr": {
+          "unique_value_count": 8584,
+          "omitted_as_measurement": true
+        },
+        "crit_leeliu": {
+          "unique_value_count": 86140,
+          "omitted_as_measurement": true
+        },
+        "crit_puauc": {
+          "unique_value_count": 34608,
+          "omitted_as_measurement": true
+        },
+        "crit_nnpurisk": {
+          "unique_value_count": 45663,
+          "omitted_as_measurement": true
+        },
+        "crit_f1hat": {
+          "unique_value_count": 45918,
+          "omitted_as_measurement": true
+        },
+        "val_f1": {
+          "unique_value_count": 45831,
+          "omitted_as_measurement": true
+        },
+        "val_bacc": {
+          "unique_value_count": 40081,
+          "omitted_as_measurement": true
+        },
+        "bacc": {
+          "unique_value_count": 40082,
+          "omitted_as_measurement": true
+        },
+        "f1": {
+          "unique_value_count": 45479,
+          "omitted_as_measurement": true
+        },
+        "auc": {
+          "unique_value_count": 33060,
+          "omitted_as_measurement": true
+        },
+        "auprc": {
+          "unique_value_count": 47672,
+          "omitted_as_measurement": true
+        },
+        "f1_bestthr": {
+          "unique_value_count": 36696,
+          "omitted_as_measurement": true
+        },
+        "thr_best": {
+          "unique_value_count": 67822,
+          "omitted_as_measurement": true
+        },
+        "precision": {
+          "unique_value_count": 43538,
+          "omitted_as_measurement": true
+        },
+        "recall": {
+          "unique_value_count": 17552,
+          "omitted_as_measurement": true
+        },
+        "fnr": {
+          "unique_value_count": 17552,
+          "omitted_as_measurement": true
+        },
+        "fpr": {
+          "unique_value_count": 18716,
+          "omitted_as_measurement": true
+        },
+        "gap": {
+          "unique_value_count": 50908,
+          "omitted_as_measurement": true
+        },
+        "pred_rate": {
+          "unique_value_count": 4915,
+          "omitted_as_measurement": true
+        },
+        "ece": {
+          "unique_value_count": 40441,
+          "omitted_as_measurement": true
+        },
+        "brier": {
+          "unique_value_count": 38690,
+          "omitted_as_measurement": true
+        },
+        "secs": {
+          "unique_value_count": 1872,
+          "omitted_as_measurement": true
+        }
+      }
+    },
+    "experiments/results/ext_results.csv": {
+      "rows": 2000,
+      "levels": {
+        "phase": [
+          "ext"
+        ],
+        "dataset": [
+          "adult",
+          "bank",
+          "breast",
+          "mushroom",
+          "spambase"
+        ],
+        "mechanism": [
+          "scar"
+        ],
+        "c": [
+          "0.1",
+          "0.3",
+          "0.5",
+          "0.7"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "method": [
+          "bbe_cvir",
+          "cvir",
+          "distpu",
+          "imbpu",
+          "vpu"
+        ],
+        "lr": [
+          "0.001",
+          "0.01"
+        ],
+        "wd": [
+          "0.0",
+          "0.0001"
+        ],
+        "hidden": [
+          "64"
+        ],
+        "epoch": [
+          "50"
+        ],
+        "alpha_true": [
+          "0.1158",
+          "0.1165",
+          "0.1179",
+          "0.1185",
+          "0.1206",
+          "0.2462",
+          "0.2465",
+          "0.2479",
+          "0.2485",
+          "0.2517",
+          "0.3724",
+          "0.3942",
+          "0.481",
+          "0.4817",
+          "0.4819",
+          "0.4821",
+          "0.4823"
+        ],
+        "alpha_used": {
+          "unique_value_count": 114,
+          "omitted_as_measurement": true
+        },
+        "crit_leeliu": {
+          "unique_value_count": 1369,
+          "omitted_as_measurement": true
+        },
+        "crit_oraclef1": {
+          "unique_value_count": 1189,
+          "omitted_as_measurement": true
+        },
+        "bacc": {
+          "unique_value_count": 1174,
+          "omitted_as_measurement": true
+        },
+        "f1": {
+          "unique_value_count": 1203,
+          "omitted_as_measurement": true
+        },
+        "auc": {
+          "unique_value_count": 1140,
+          "omitted_as_measurement": true
+        },
+        "secs": {
+          "unique_value_count": 34,
+          "omitted_as_measurement": true
+        }
+      }
+    },
+    "experiments/results/graph_results.csv": {
+      "rows": 2880,
+      "levels": {
+        "dataset": [
+          "citeseer",
+          "cora"
+        ],
+        "rewire": [
+          "0.0",
+          "0.4",
+          "0.8"
+        ],
+        "homophily": {
+          "unique_value_count": 21,
+          "omitted_as_measurement": true
+        },
+        "backbone": [
+          "gcn",
+          "mlp"
+        ],
+        "c": [
+          "0.1",
+          "0.5"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "method": [
+          "bbe_nnpu",
+          "cvir",
+          "imbpu",
+          "nnpu",
+          "uasn",
+          "wce"
+        ],
+        "lr": [
+          "0.001",
+          "0.01"
+        ],
+        "wd": [
+          "0.0",
+          "0.0005"
+        ],
+        "alpha_true": [
+          "0.1988",
+          "0.2043",
+          "0.2068",
+          "0.2079",
+          "0.2214",
+          "0.2869",
+          "0.2968",
+          "0.3005",
+          "0.3036",
+          "0.306"
+        ],
+        "alpha_used": {
+          "unique_value_count": 89,
+          "omitted_as_measurement": true
+        },
+        "crit_leeliu": {
+          "unique_value_count": 1488,
+          "omitted_as_measurement": true
+        },
+        "crit_oraclef1": {
+          "unique_value_count": 1457,
+          "omitted_as_measurement": true
+        },
+        "bacc": {
+          "unique_value_count": 1372,
+          "omitted_as_measurement": true
+        },
+        "f1": {
+          "unique_value_count": 1417,
+          "omitted_as_measurement": true
+        },
+        "auc": {
+          "unique_value_count": 1539,
+          "omitted_as_measurement": true
+        },
+        "auprc": {
+          "unique_value_count": 1689,
+          "omitted_as_measurement": true
+        },
+        "f1_bestthr": {
+          "unique_value_count": 1501,
+          "omitted_as_measurement": true
+        },
+        "thr_best": {
+          "unique_value_count": 1572,
+          "omitted_as_measurement": true
+        },
+        "precision": {
+          "unique_value_count": 1214,
+          "omitted_as_measurement": true
+        },
+        "recall": {
+          "unique_value_count": 941,
+          "omitted_as_measurement": true
+        },
+        "pred_rate": {
+          "unique_value_count": 627,
+          "omitted_as_measurement": true
+        },
+        "ece": {
+          "unique_value_count": 1472,
+          "omitted_as_measurement": true
+        },
+        "brier": {
+          "unique_value_count": 1404,
+          "omitted_as_measurement": true
+        },
+        "secs": {
+          "unique_value_count": 191,
+          "omitted_as_measurement": true
+        }
+      }
+    },
+    "experiments/results/mnist_results.csv": {
+      "rows": 220,
+      "levels": {
+        "phase": [
+          "mnist"
+        ],
+        "dataset": [
+          "mnist20k"
+        ],
+        "mechanism": [
+          "scar"
+        ],
+        "c": [
+          "0.3",
+          "0.5"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "method": [
+          "bbe_cvir",
+          "bbe_nnpu",
+          "cvir",
+          "distpu",
+          "en",
+          "imbpu",
+          "nnpu",
+          "uasn",
+          "upu",
+          "vpu",
+          "wce"
+        ],
+        "lr": [
+          "0.0001",
+          "0.001"
+        ],
+        "wd": [
+          "0.0",
+          "0.0001"
+        ],
+        "hidden": [
+          "128"
+        ],
+        "epoch": [
+          "30"
+        ],
+        "alpha_true": [
+          "0.4862",
+          "0.4884",
+          "0.4903",
+          "0.4936",
+          "0.4953"
+        ],
+        "alpha_used": {
+          "unique_value_count": 15,
+          "omitted_as_measurement": true
+        },
+        "crit_leeliu": {
+          "unique_value_count": 214,
+          "omitted_as_measurement": true
+        },
+        "crit_oraclef1": {
+          "unique_value_count": 207,
+          "omitted_as_measurement": true
+        },
+        "bacc": {
+          "unique_value_count": 200,
+          "omitted_as_measurement": true
+        },
+        "f1": {
+          "unique_value_count": 200,
+          "omitted_as_measurement": true
+        },
+        "auc": {
+          "unique_value_count": 153,
+          "omitted_as_measurement": true
+        },
+        "secs": {
+          "unique_value_count": 57,
+          "omitted_as_measurement": true
+        }
+      }
+    },
+    "experiments/results/native_results.csv": {
+      "rows": 340,
+      "levels": {
+        "phase": [
+          "main",
+          "prior"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "method": [
+          "bbe_cvir",
+          "bbe_nnpu",
+          "cvir",
+          "distpu_off",
+          "en",
+          "holistic_off",
+          "imbpu",
+          "nnpu",
+          "nnpu_x0.5",
+          "nnpu_x0.75",
+          "nnpu_x1.0",
+          "nnpu_x1.25",
+          "nnpu_x1.5",
+          "uasn",
+          "upu",
+          "vpu_off",
+          "wce"
+        ],
+        "lr": [
+          "",
+          "0.001",
+          "0.01"
+        ],
+        "wd": [
+          "",
+          "0.0",
+          "0.0001"
+        ],
+        "cfg": [
+          "",
+          "lr0.0001|lam0.03",
+          "lr0.0001|lam0.1",
+          "lr0.001|warm_epochs10",
+          "lr0.001|warm_epochs20",
+          "lr0.002|warm_epochs10",
+          "lr0.002|warm_epochs20",
+          "lr3e-05|lam0.03",
+          "lr3e-05|lam0.1",
+          "warm_lr0.0005|co_mixup2.0",
+          "warm_lr0.0005|co_mixup5.0",
+          "warm_lr0.001|co_mixup2.0",
+          "warm_lr0.001|co_mixup5.0"
+        ],
+        "alpha_true": [
+          "0.32836"
+        ],
+        "alpha_used": [
+          "",
+          "0.16418",
+          "0.24627",
+          "0.32836",
+          "0.41045",
+          "0.49254",
+          "0.72786",
+          "0.73618",
+          "0.73754",
+          "0.73861",
+          "0.75322"
+        ],
+        "c_true": [
+          "0.55073",
+          "0.56012",
+          "0.56305"
+        ],
+        "crit_leeliu": {
+          "unique_value_count": 289,
+          "omitted_as_measurement": true
+        },
+        "crit_oraclef1": {
+          "unique_value_count": 277,
+          "omitted_as_measurement": true
+        },
+        "bacc": {
+          "unique_value_count": 246,
+          "omitted_as_measurement": true
+        },
+        "f1": {
+          "unique_value_count": 269,
+          "omitted_as_measurement": true
+        },
+        "auc": {
+          "unique_value_count": 247,
+          "omitted_as_measurement": true
+        },
+        "auprc": {
+          "unique_value_count": 271,
+          "omitted_as_measurement": true
+        },
+        "f1_bestthr": {
+          "unique_value_count": 253,
+          "omitted_as_measurement": true
+        },
+        "thr_best": {
+          "unique_value_count": 148,
+          "omitted_as_measurement": true
+        },
+        "precision": {
+          "unique_value_count": 277,
+          "omitted_as_measurement": true
+        },
+        "recall": {
+          "unique_value_count": 255,
+          "omitted_as_measurement": true
+        },
+        "pred_rate": {
+          "unique_value_count": 265,
+          "omitted_as_measurement": true
+        },
+        "ece": {
+          "unique_value_count": 258,
+          "omitted_as_measurement": true
+        },
+        "brier": {
+          "unique_value_count": 248,
+          "omitted_as_measurement": true
+        },
+        "secs": {
+          "unique_value_count": 91,
+          "omitted_as_measurement": true
+        }
+      }
+    },
+    "experiments/results/officialgrid_results.csv": {
+      "rows": 1320,
+      "levels": {
+        "phase": [
+          "mnist",
+          "tab"
+        ],
+        "dataset": [
+          "adult",
+          "bank",
+          "breast",
+          "mnist20k",
+          "mushroom",
+          "spambase"
+        ],
+        "mechanism": [
+          "scar"
+        ],
+        "c": [
+          "0.1",
+          "0.3",
+          "0.5",
+          "0.7"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "method": [
+          "distpu_off",
+          "holistic_off",
+          "vpu_off"
+        ],
+        "cfg": [
+          "lr0.0001|lam0.03",
+          "lr0.0001|lam0.1",
+          "lr0.001|warm_epochs10",
+          "lr0.001|warm_epochs20",
+          "lr0.002|warm_epochs10",
+          "lr0.002|warm_epochs20",
+          "lr3e-05|lam0.03",
+          "lr3e-05|lam0.1",
+          "warm_lr0.0005|co_mixup2.0",
+          "warm_lr0.0005|co_mixup5.0",
+          "warm_lr0.001|co_mixup2.0",
+          "warm_lr0.001|co_mixup5.0"
+        ],
+        "hidden": [
+          "128",
+          "64"
+        ],
+        "alpha_true": [
+          "0.1158",
+          "0.1165",
+          "0.1179",
+          "0.1185",
+          "0.1206",
+          "0.2462",
+          "0.2465",
+          "0.2479",
+          "0.2485",
+          "0.2517",
+          "0.3724",
+          "0.3942",
+          "0.481",
+          "0.4817",
+          "0.4819",
+          "0.4821",
+          "0.4823",
+          "0.4862",
+          "0.4884",
+          "0.4903",
+          "0.4936",
+          "0.4953"
+        ],
+        "alpha_used": {
+          "unique_value_count": 23,
+          "omitted_as_measurement": true
+        },
+        "crit_leeliu": {
+          "unique_value_count": 1006,
+          "omitted_as_measurement": true
+        },
+        "crit_oraclef1": {
+          "unique_value_count": 883,
+          "omitted_as_measurement": true
+        },
+        "bacc": {
+          "unique_value_count": 862,
+          "omitted_as_measurement": true
+        },
+        "f1": {
+          "unique_value_count": 881,
+          "omitted_as_measurement": true
+        },
+        "auc": {
+          "unique_value_count": 821,
+          "omitted_as_measurement": true
+        },
+        "auprc": {
+          "unique_value_count": 937,
+          "omitted_as_measurement": true
+        },
+        "f1_bestthr": {
+          "unique_value_count": 842,
+          "omitted_as_measurement": true
+        },
+        "thr_best": {
+          "unique_value_count": 1157,
+          "omitted_as_measurement": true
+        },
+        "precision": {
+          "unique_value_count": 814,
+          "omitted_as_measurement": true
+        },
+        "recall": {
+          "unique_value_count": 652,
+          "omitted_as_measurement": true
+        },
+        "pred_rate": {
+          "unique_value_count": 639,
+          "omitted_as_measurement": true
+        },
+        "ece": {
+          "unique_value_count": 982,
+          "omitted_as_measurement": true
+        },
+        "brier": {
+          "unique_value_count": 943,
+          "omitted_as_measurement": true
+        },
+        "secs": {
+          "unique_value_count": 472,
+          "omitted_as_measurement": true
+        }
+      }
+    },
+    "experiments/results/p15_results.csv": {
+      "rows": 400,
+      "levels": {
+        "phase": [
+          "p15"
+        ],
+        "dataset": [
+          "adult",
+          "bank",
+          "breast",
+          "mushroom",
+          "spambase"
+        ],
+        "mechanism": [
+          "scar"
+        ],
+        "c": [
+          "0.1",
+          "0.3",
+          "0.5",
+          "0.7"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "method": [
+          "bbe_nnpu"
+        ],
+        "lr": [
+          "0.001",
+          "0.01"
+        ],
+        "wd": [
+          "0.0",
+          "0.0001"
+        ],
+        "hidden": [
+          "64"
+        ],
+        "epoch": [
+          "50"
+        ],
+        "alpha_true": [
+          "0.1158",
+          "0.1165",
+          "0.1179",
+          "0.1185",
+          "0.1206",
+          "0.2462",
+          "0.2465",
+          "0.2479",
+          "0.2485",
+          "0.2517",
+          "0.3724",
+          "0.3942",
+          "0.481",
+          "0.4817",
+          "0.4819",
+          "0.4821",
+          "0.4823"
+        ],
+        "alpha_used": {
+          "unique_value_count": 98,
+          "omitted_as_measurement": true
+        },
+        "crit_leeliu": {
+          "unique_value_count": 340,
+          "omitted_as_measurement": true
+        },
+        "crit_oraclef1": {
+          "unique_value_count": 314,
+          "omitted_as_measurement": true
+        },
+        "bacc": {
+          "unique_value_count": 324,
+          "omitted_as_measurement": true
+        },
+        "f1": {
+          "unique_value_count": 316,
+          "omitted_as_measurement": true
+        },
+        "auc": {
+          "unique_value_count": 317,
+          "omitted_as_measurement": true
+        },
+        "secs": {
+          "unique_value_count": 17,
+          "omitted_as_measurement": true
+        }
+      }
+    },
+    "experiments/results/p1_results.csv": {
+      "rows": 2400,
+      "levels": {
+        "dataset": [
+          "adult",
+          "bank",
+          "breast",
+          "mushroom",
+          "spambase"
+        ],
+        "mechanism": [
+          "scar"
+        ],
+        "c": [
+          "0.1",
+          "0.3",
+          "0.5",
+          "0.7"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "method": [
+          "en",
+          "nnpu",
+          "tice_nnpu",
+          "uasn",
+          "upu",
+          "wce"
+        ],
+        "lr": [
+          "0.001",
+          "0.01"
+        ],
+        "wd": [
+          "0.0",
+          "0.0001"
+        ],
+        "alpha_true": [
+          "0.1158",
+          "0.1165",
+          "0.1179",
+          "0.1185",
+          "0.1206",
+          "0.2462",
+          "0.2465",
+          "0.2479",
+          "0.2485",
+          "0.2517",
+          "0.3724",
+          "0.3942",
+          "0.481",
+          "0.4817",
+          "0.4819",
+          "0.4821",
+          "0.4823"
+        ],
+        "alpha_used": {
+          "unique_value_count": 92,
+          "omitted_as_measurement": true
+        },
+        "crit_leeliu": {
+          "unique_value_count": 1784,
+          "omitted_as_measurement": true
+        },
+        "crit_oraclef1": {
+          "unique_value_count": 1595,
+          "omitted_as_measurement": true
+        },
+        "bacc": {
+          "unique_value_count": 1504,
+          "omitted_as_measurement": true
+        },
+        "f1": {
+          "unique_value_count": 1563,
+          "omitted_as_measurement": true
+        },
+        "auc": {
+          "unique_value_count": 1227,
+          "omitted_as_measurement": true
+        },
+        "secs": {
+          "unique_value_count": 36,
+          "omitted_as_measurement": true
+        }
+      }
+    },
+    "experiments/results/p2_results.csv": {
+      "rows": 6000,
+      "levels": {
+        "phase": [
+          "p2"
+        ],
+        "dataset": [
+          "adult",
+          "bank",
+          "breast",
+          "mushroom",
+          "spambase"
+        ],
+        "mechanism": [
+          "scar"
+        ],
+        "c": [
+          "0.3",
+          "0.5"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "method": [
+          "en",
+          "nnpu",
+          "uasn",
+          "upu",
+          "wce"
+        ],
+        "lr": [
+          "0.001",
+          "0.01"
+        ],
+        "wd": [
+          "0.0",
+          "0.0001"
+        ],
+        "hidden": [
+          "128",
+          "32"
+        ],
+        "epoch": [
+          "10",
+          "25",
+          "50"
+        ],
+        "alpha_true": [
+          "0.1158",
+          "0.1165",
+          "0.1179",
+          "0.1185",
+          "0.1206",
+          "0.2462",
+          "0.2465",
+          "0.2479",
+          "0.2485",
+          "0.2517",
+          "0.3724",
+          "0.3942",
+          "0.481",
+          "0.4817",
+          "0.4819",
+          "0.4821",
+          "0.4823"
+        ],
+        "alpha_used": {
+          "unique_value_count": 17,
+          "omitted_as_measurement": true
+        },
+        "crit_leeliu": {
+          "unique_value_count": 3461,
+          "omitted_as_measurement": true
+        },
+        "crit_oraclef1": {
+          "unique_value_count": 2775,
+          "omitted_as_measurement": true
+        },
+        "bacc": {
+          "unique_value_count": 2553,
+          "omitted_as_measurement": true
+        },
+        "f1": {
+          "unique_value_count": 2803,
+          "omitted_as_measurement": true
+        },
+        "auc": {
+          "unique_value_count": 1690,
+          "omitted_as_measurement": true
+        },
+        "secs": {
+          "unique_value_count": 45,
+          "omitted_as_measurement": true
+        }
+      }
+    },
+    "experiments/results/prior_estimation_track.csv": {
+      "rows": 1200,
+      "levels": {
+        "separation": [
+          "0.5",
+          "1.0",
+          "2.0",
+          "4.0"
+        ],
+        "alpha_true": [
+          "0.02",
+          "0.05",
+          "0.1",
+          "0.3"
+        ],
+        "mechanism": [
+          "SAR-attribute",
+          "SAR-gap",
+          "SCAR"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "estimator": [
+          "BBE",
+          "DEDPUL",
+          "KM1",
+          "KM2",
+          "TIcE"
+        ],
+        "alpha_hat": {
+          "unique_value_count": 766,
+          "omitted_as_measurement": true
+        },
+        "abs_error": {
+          "unique_value_count": 863,
+          "omitted_as_measurement": true
+        },
+        "signed_error": {
+          "unique_value_count": 869,
+          "omitted_as_measurement": true
+        },
+        "relative_error": {
+          "unique_value_count": 878,
+          "omitted_as_measurement": true
+        },
+        "oracle_auc": {
+          "unique_value_count": 80,
+          "omitted_as_measurement": true
+        },
+        "n_positive": [
+          "200"
+        ],
+        "n_unlabeled": [
+          "600"
+        ],
+        "seconds": {
+          "unique_value_count": 1173,
+          "omitted_as_measurement": true
+        },
+        "status": [
+          "ok"
+        ],
+        "error": [
+          ""
+        ]
+      }
+    },
+    "experiments/results/propensity_weighted_track.csv": {
+      "rows": 250,
+      "levels": {
+        "dataset": [
+          "adult",
+          "bank",
+          "breast",
+          "mushroom",
+          "spambase"
+        ],
+        "mechanism": [
+          "sar_attr",
+          "sar_extreme",
+          "sar_gap",
+          "sar_indep",
+          "scar"
+        ],
+        "c": [
+          "0.3",
+          "0.5"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "method": [
+          "pg_ipw"
+        ],
+        "posterior_model": [
+          "HGB-5fold-OOF"
+        ],
+        "alpha_true": [
+          "0.1158333333333333",
+          "0.1164583333333333",
+          "0.1179166666666666",
+          "0.1185416666666666",
+          "0.120625",
+          "0.24625",
+          "0.2464583333333333",
+          "0.2479166666666666",
+          "0.2485416666666666",
+          "0.2516666666666666",
+          "0.3724340175953079",
+          "0.3942028985507246",
+          "0.4810416666666666",
+          "0.4816666666666667",
+          "0.481875",
+          "0.4820833333333333",
+          "0.4822916666666667"
+        ],
+        "c_realized": {
+          "unique_value_count": 183,
+          "omitted_as_measurement": true
+        },
+        "bacc": {
+          "unique_value_count": 234,
+          "omitted_as_measurement": true
+        },
+        "f1": {
+          "unique_value_count": 225,
+          "omitted_as_measurement": true
+        },
+        "auc": {
+          "unique_value_count": 225,
+          "omitted_as_measurement": true
+        },
+        "auprc": {
+          "unique_value_count": 225,
+          "omitted_as_measurement": true
+        },
+        "f1_bestthr": {
+          "unique_value_count": 208,
+          "omitted_as_measurement": true
+        },
+        "thr_best": {
+          "unique_value_count": 248,
+          "omitted_as_measurement": true
+        },
+        "precision": {
+          "unique_value_count": 198,
+          "omitted_as_measurement": true
+        },
+        "recall": {
+          "unique_value_count": 206,
+          "omitted_as_measurement": true
+        },
+        "pred_rate": {
+          "unique_value_count": 192,
+          "omitted_as_measurement": true
+        },
+        "ece": {
+          "unique_value_count": 248,
+          "omitted_as_measurement": true
+        },
+        "brier": {
+          "unique_value_count": 248,
+          "omitted_as_measurement": true
+        },
+        "k_hat": {
+          "unique_value_count": 248,
+          "omitted_as_measurement": true
+        },
+        "e_min_labeled": {
+          "unique_value_count": 248,
+          "omitted_as_measurement": true
+        },
+        "e_median_labeled": {
+          "unique_value_count": 248,
+          "omitted_as_measurement": true
+        },
+        "e_max_labeled": {
+          "unique_value_count": 248,
+          "omitted_as_measurement": true
+        },
+        "propensity_mae_positive": {
+          "unique_value_count": 250,
+          "omitted_as_measurement": true
+        },
+        "propensity_spearman_positive": {
+          "unique_value_count": 199,
+          "omitted_as_measurement": true
+        },
+        "risk_steps": [
+          "1034",
+          "1154",
+          "1168",
+          "1200",
+          "611",
+          "635",
+          "641",
+          "682",
+          "728",
+          "833",
+          "852",
+          "944"
+        ],
+        "secs": {
+          "unique_value_count": 250,
+          "omitted_as_measurement": true
+        },
+        "status": [
+          "ok"
+        ],
+        "error": [
+          ""
+        ]
+      }
+    },
+    "experiments/results/rare_dense_track.csv": {
+      "rows": 720,
+      "levels": {
+        "dataset": [
+          "adult",
+          "bank",
+          "mushroom",
+          "spambase"
+        ],
+        "alpha_target": [
+          "0.01",
+          "0.02",
+          "0.03",
+          "0.05",
+          "0.075",
+          "0.1"
+        ],
+        "c": [
+          "0.5"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "method": [
+          "bbe_cvir",
+          "cvir",
+          "imbpu",
+          "nnpu",
+          "uasn",
+          "wce"
+        ],
+        "base_method": [
+          "cvir",
+          "imbpu",
+          "nnpu",
+          "uasn",
+          "wce"
+        ],
+        "lr": [
+          "0.001",
+          "0.01"
+        ],
+        "wd": [
+          "0.0",
+          "0.0001"
+        ],
+        "epochs": [
+          "50"
+        ],
+        "n_train": {
+          "unique_value_count": 94,
+          "omitted_as_measurement": true
+        },
+        "n_labeled_positive": {
+          "unique_value_count": 34,
+          "omitted_as_measurement": true
+        },
+        "n_unlabeled": {
+          "unique_value_count": 29,
+          "omitted_as_measurement": true
+        },
+        "alpha_train_population": {
+          "unique_value_count": 92,
+          "omitted_as_measurement": true
+        },
+        "alpha_unlabeled": {
+          "unique_value_count": 13,
+          "omitted_as_measurement": true
+        },
+        "alpha_test": {
+          "unique_value_count": 82,
+          "omitted_as_measurement": true
+        },
+        "alpha_used": {
+          "unique_value_count": 129,
+          "omitted_as_measurement": true
+        },
+        "alpha_estimation_ratio": {
+          "unique_value_count": 118,
+          "omitted_as_measurement": true
+        },
+        "bacc": {
+          "unique_value_count": 534,
+          "omitted_as_measurement": true
+        },
+        "f1": {
+          "unique_value_count": 482,
+          "omitted_as_measurement": true
+        },
+        "auc": {
+          "unique_value_count": 653,
+          "omitted_as_measurement": true
+        },
+        "auprc": {
+          "unique_value_count": 659,
+          "omitted_as_measurement": true
+        },
+        "ap_lift": {
+          "unique_value_count": 672,
+          "omitted_as_measurement": true
+        },
+        "normalized_ap_lift": {
+          "unique_value_count": 657,
+          "omitted_as_measurement": true
+        },
+        "f1_bestthr": {
+          "unique_value_count": 537,
+          "omitted_as_measurement": true
+        },
+        "thr_best": {
+          "unique_value_count": 685,
+          "omitted_as_measurement": true
+        },
+        "precision": {
+          "unique_value_count": 426,
+          "omitted_as_measurement": true
+        },
+        "recall": {
+          "unique_value_count": 316,
+          "omitted_as_measurement": true
+        },
+        "pred_rate": {
+          "unique_value_count": 534,
+          "omitted_as_measurement": true
+        },
+        "ece": {
+          "unique_value_count": 720,
+          "omitted_as_measurement": true
+        },
+        "brier": {
+          "unique_value_count": 720,
+          "omitted_as_measurement": true
+        },
+        "secs": {
+          "unique_value_count": 718,
+          "omitted_as_measurement": true
+        },
+        "status": [
+          "ok"
+        ],
+        "error": [
+          ""
+        ]
+      }
+    },
+    "experiments/results/sarem_results.csv": {
+      "rows": 990,
+      "levels": {
+        "dataset": [
+          "adult",
+          "bank",
+          "breast",
+          "mushroom",
+          "spambase"
+        ],
+        "mechanism": [
+          "sar_attr",
+          "sar_extreme",
+          "sar_gap",
+          "sar_indep",
+          "scar"
+        ],
+        "c": [
+          "0.3",
+          "0.5"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "method": [
+          "neg",
+          "sar_em",
+          "scar_c"
+        ],
+        "prop_spec": [
+          "-",
+          "all",
+          "oracle"
+        ],
+        "alpha_true": [
+          "0.1158",
+          "0.1165",
+          "0.1179",
+          "0.1185",
+          "0.1206",
+          "0.2462",
+          "0.2465",
+          "0.2479",
+          "0.2485",
+          "0.2517",
+          "0.3724",
+          "0.3942",
+          "0.481",
+          "0.4817",
+          "0.4819",
+          "0.4821",
+          "0.4823"
+        ],
+        "bacc": {
+          "unique_value_count": 703,
+          "omitted_as_measurement": true
+        },
+        "f1": {
+          "unique_value_count": 717,
+          "omitted_as_measurement": true
+        },
+        "auc": {
+          "unique_value_count": 574,
+          "omitted_as_measurement": true
+        },
+        "auprc": {
+          "unique_value_count": 682,
+          "omitted_as_measurement": true
+        },
+        "f1_bestthr": {
+          "unique_value_count": 573,
+          "omitted_as_measurement": true
+        },
+        "thr_best": {
+          "unique_value_count": 834,
+          "omitted_as_measurement": true
+        },
+        "precision": {
+          "unique_value_count": 475,
+          "omitted_as_measurement": true
+        },
+        "recall": {
+          "unique_value_count": 599,
+          "omitted_as_measurement": true
+        },
+        "pred_rate": {
+          "unique_value_count": 465,
+          "omitted_as_measurement": true
+        },
+        "ece": {
+          "unique_value_count": 793,
+          "omitted_as_measurement": true
+        },
+        "brier": {
+          "unique_value_count": 707,
+          "omitted_as_measurement": true
+        },
+        "iters": {
+          "unique_value_count": 207,
+          "omitted_as_measurement": true
+        },
+        "secs": {
+          "unique_value_count": 354,
+          "omitted_as_measurement": true
+        }
+      }
+    },
+    "experiments/results/scartest_results.csv": {
+      "rows": 400,
+      "levels": {
+        "dataset": [
+          "adult",
+          "bank",
+          "breast",
+          "mushroom",
+          "spambase"
+        ],
+        "mechanism": [
+          "sar_attr",
+          "sar_extreme",
+          "sar_gap",
+          "scar"
+        ],
+        "c": [
+          "0.3",
+          "0.5"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "stat": [
+          "ks",
+          "nb_auc"
+        ],
+        "p": {
+          "unique_value_count": 128,
+          "omitted_as_measurement": true
+        },
+        "reject": [
+          "0",
+          "1"
+        ],
+        "T0": {
+          "unique_value_count": 395,
+          "omitted_as_measurement": true
+        },
+        "null_mean": {
+          "unique_value_count": 395,
+          "omitted_as_measurement": true
+        },
+        "purity": {
+          "unique_value_count": 137,
+          "omitted_as_measurement": true
+        },
+        "c_hat": {
+          "unique_value_count": 132,
+          "omitted_as_measurement": true
+        },
+        "secs": {
+          "unique_value_count": 82,
+          "omitted_as_measurement": true
+        }
+      }
+    },
+    "experiments/results/temporal_native_results.csv": {
+      "rows": 360,
+      "levels": {
+        "dataset": [
+          "debian",
+          "swissprot"
+        ],
+        "seed": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "method": [
+          "cvir_bbe",
+          "distpu_bbe_off",
+          "holistic_off",
+          "imbpu_bbe",
+          "nnpu_bbe",
+          "uasn",
+          "upu_bbe",
+          "vpu_off",
+          "wce"
+        ],
+        "implementation": [
+          "authors' code adapter",
+          "loss-level reproduction"
+        ],
+        "prior_source": [
+          "BBE(t0 P/U)",
+          "none"
+        ],
+        "selection_criterion": [
+          "Lee-Liu (P/U only)"
+        ],
+        "selected": [
+          "0",
+          "1"
+        ],
+        "lr": [
+          "",
+          "0.001",
+          "0.01"
+        ],
+        "wd": [
+          "",
+          "0.0",
+          "0.0001"
+        ],
+        "cfg": [
+          "",
+          "lr=0.0001|lam=0.03",
+          "lr=0.0001|lam=0.1",
+          "lr=0.001|warm_epochs=10",
+          "lr=0.001|warm_epochs=20",
+          "lr=0.002|warm_epochs=10",
+          "lr=0.002|warm_epochs=20",
+          "lr=3e-05|lam=0.03",
+          "lr=3e-05|lam=0.1",
+          "warm_lr=0.0005|co_mixup=2.0",
+          "warm_lr=0.0005|co_mixup=5.0",
+          "warm_lr=0.001|co_mixup=2.0",
+          "warm_lr=0.001|co_mixup=5.0"
+        ],
+        "alpha_train_bbe": [
+          "0.154241",
+          "0.161033",
+          "0.173993",
+          "0.205409",
+          "0.232673",
+          "0.434415",
+          "0.441813",
+          "0.498578",
+          "0.507182",
+          "0.508642"
+        ],
+        "alpha_val_bbe": [
+          "0.436782",
+          "0.459289",
+          "0.460624",
+          "0.4918",
+          "0.544774",
+          "0.568589",
+          "1.0"
+        ],
+        "n_train_p": [
+          "2732",
+          "3006"
+        ],
+        "n_train_u": [
+          "17427",
+          "28143"
+        ],
+        "n_val_p": [
+          "151",
+          "96"
+        ],
+        "n_val_u": [
+          "17307",
+          "27979"
+        ],
+        "n_test": [
+          "17300",
+          "27974"
+        ],
+        "n_test_events": [
+          "115",
+          "126"
+        ],
+        "event_rate": [
+          "",
+          "0.004504",
+          "0.006647"
+        ],
+        "crit_nnpurisk": {
+          "unique_value_count": 360,
+          "omitted_as_measurement": true
+        },
+        "crit_leeliu": {
+          "unique_value_count": 358,
+          "omitted_as_measurement": true
+        },
+        "crit_puauc": {
+          "unique_value_count": 360,
+          "omitted_as_measurement": true
+        },
+        "auc": {
+          "unique_value_count": 91,
+          "omitted_as_measurement": true
+        },
+        "ap": {
+          "unique_value_count": 91,
+          "omitted_as_measurement": true
+        },
+        "recall_at_1pct": {
+          "unique_value_count": 16,
+          "omitted_as_measurement": true
+        },
+        "precision_at_1pct": {
+          "unique_value_count": 16,
+          "omitted_as_measurement": true
+        },
+        "enrichment_at_1pct": {
+          "unique_value_count": 16,
+          "omitted_as_measurement": true
+        },
+        "recall_at_5pct": {
+          "unique_value_count": 35,
+          "omitted_as_measurement": true
+        },
+        "precision_at_5pct": {
+          "unique_value_count": 35,
+          "omitted_as_measurement": true
+        },
+        "enrichment_at_5pct": {
+          "unique_value_count": 35,
+          "omitted_as_measurement": true
+        },
+        "secs": {
+          "unique_value_count": 219,
+          "omitted_as_measurement": true
+        }
+      }
+    }
+  }
+}

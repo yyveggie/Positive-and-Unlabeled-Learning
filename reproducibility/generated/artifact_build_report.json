@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "upstream_components": 8,
+  "upstream_revision_failures": 0,
+  "result_files": 251,
+  "canonical_result_files": 23,
+  "track_row_count_checks": 25,
+  "track_row_count_failures": 0,
+  "failure_or_degeneracy_events": 9321,
+  "execution_log_event_lines": 2,
+  "sarem_missing_planned_rows": 10,
+  "status": "verified"
+}

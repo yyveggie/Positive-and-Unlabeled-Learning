@@ -1,0 +1,26 @@
+track_id,path,scope,expected_rows,observed_rows,row_count_match,status
+main_tabular_classical,experiments/results/p1_results.csv,whole file,2400,2400,1,verified
+main_tabular_bbe_nnpu,experiments/results/p15_results.csv,whole file,400,400,1,verified
+main_tabular_modern_loss_ports,experiments/results/ext_results.csv,whole file,2000,2000,1,verified
+main_tabular_official,experiments/results/officialgrid_results.csv,whole file,1320,1320,1,verified
+main_tabular_official,experiments/results/officialgrid_results.csv,declared filter: phase=tab,1200,1200,1,verified
+mnist_control,experiments/results/mnist_results.csv,loss-level rows,220,220,1,verified
+mnist_control,experiments/results/officialgrid_results.csv,official rows: phase=mnist,120,120,1,verified
+selection_criteria_enlarged,experiments/results/crit_results.csv,whole file,7200,7200,1,verified
+oracle_gap_enlarged,experiments/results/p2_results.csv,whole file,6000,6000,1,verified
+prior_misspecification,experiments/results/e3_results.csv,whole file,1000,1000,1,verified
+sar_fixed_threshold,experiments/results/e4_results.csv,whole file,1800,1800,1,verified
+sar_calibration,experiments/results/calib_results.csv,whole file,5600,5600,1,verified
+sar_em,experiments/results/sarem_results.csv,whole file,990,990,1,verified
+scar_tests,experiments/results/scartest_results.csv,whole file,400,400,1,verified
+rare_coarse_and_fraud,experiments/results/e5_results.csv,whole file,3360,3360,1,verified
+frozen_representation,experiments/results/e6_results.csv,whole file,1280,1280,1,verified
+graph_message_passing,experiments/results/graph_results.csv,whole file,2880,2880,1,verified
+native_static_swissprot,experiments/results/native_results.csv,whole file,340,340,1,verified
+class_prior_factorial,experiments/results/prior_estimation_track.csv,whole file,1200,1200,1,verified
+propensity_weighted,experiments/results/propensity_weighted_track.csv,whole file,250,250,1,verified
+rare_dense,experiments/results/rare_dense_track.csv,whole file,720,720,1,verified
+end_to_end_vision,experiments/results/end_to_end_vision_track.csv,whole file,18,18,1,verified
+temporal_native,experiments/results/temporal_native_results.csv,whole file,360,360,1,verified
+expanded_main,experiments/results/expanded_results.csv,whole file,181440,181440,1,verified
+expanded_prior,experiments/results/expanded_prior_results.csv,whole file,10500,10500,1,verified

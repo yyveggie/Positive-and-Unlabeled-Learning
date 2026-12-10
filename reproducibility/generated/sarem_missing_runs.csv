@@ -1,0 +1,11 @@
+dataset,mechanism,c,seed,method,prop_spec
+adult,sar_gap,0.5,0,sar_em,oracle
+adult,sar_gap,0.5,0,sar_em,all
+adult,sar_gap,0.5,1,sar_em,oracle
+adult,sar_gap,0.5,1,sar_em,all
+adult,sar_gap,0.5,2,sar_em,oracle
+adult,sar_gap,0.5,2,sar_em,all
+adult,sar_gap,0.5,3,sar_em,oracle
+adult,sar_gap,0.5,3,sar_em,all
+adult,sar_gap,0.5,4,sar_em,oracle
+adult,sar_gap,0.5,4,sar_em,all
