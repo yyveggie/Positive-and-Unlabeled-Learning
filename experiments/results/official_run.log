@@ -1,0 +1,222 @@
+===== PHASE tab 10:48:06 =====
+[tab] breast c=0.1 seed=0
+[0. 1.]
+[0.62756598 0.37243402]
+[tab] breast c=0.1 seed=1
+[0. 1.]
+[0.62756598 0.37243402]
+[tab] breast c=0.1 seed=2
+[0. 1.]
+[0.62756598 0.37243402]
+[tab] breast c=0.3 seed=0
+[0. 1.]
+[0.62756598 0.37243402]
+[tab] breast c=0.3 seed=1
+[0. 1.]
+[0.62756598 0.37243402]
+[tab] breast c=0.3 seed=2
+[0. 1.]
+[0.62756598 0.37243402]
+[tab] breast c=0.5 seed=0
+[0. 1.]
+[0.62756598 0.37243402]
+[tab] breast c=0.5 seed=1
+[0. 1.]
+[0.62756598 0.37243402]
+[tab] breast c=0.5 seed=2
+[0. 1.]
+[0.62756598 0.37243402]
+[tab] breast c=0.7 seed=0
+[0. 1.]
+[0.62756598 0.37243402]
+[tab] breast c=0.7 seed=1
+[0. 1.]
+[0.62756598 0.37243402]
+[tab] breast c=0.7 seed=2
+[0. 1.]
+[0.62756598 0.37243402]
+[tab] spambase c=0.1 seed=0
+[0. 1.]
+[0.6057971 0.3942029]
+[tab] spambase c=0.1 seed=1
+[0. 1.]
+[0.6057971 0.3942029]
+[tab] spambase c=0.1 seed=2
+[0. 1.]
+[0.6057971 0.3942029]
+[tab] spambase c=0.3 seed=0
+[0. 1.]
+[0.6057971 0.3942029]
+[tab] spambase c=0.3 seed=1
+[0. 1.]
+[0.6057971 0.3942029]
+[tab] spambase c=0.3 seed=2
+[0. 1.]
+[0.6057971 0.3942029]
+[tab] spambase c=0.5 seed=0
+[0. 1.]
+[0.6057971 0.3942029]
+[tab] spambase c=0.5 seed=1
+[0. 1.]
+[0.6057971 0.3942029]
+[tab] spambase c=0.5 seed=2
+[0. 1.]
+[0.6057971 0.3942029]
+[tab] spambase c=0.7 seed=0
+[0. 1.]
+[0.6057971 0.3942029]
+[tab] spambase c=0.7 seed=1
+[0. 1.]
+[0.6057971 0.3942029]
+[tab] spambase c=0.7 seed=2
+[0. 1.]
+[0.6057971 0.3942029]
+[tab] mushroom c=0.1 seed=0
+[0. 1.]
+[0.51895833 0.48104167]
+[tab] mushroom c=0.1 seed=1
+[0. 1.]
+[0.51791667 0.48208333]
+[tab] mushroom c=0.1 seed=2
+[0. 1.]
+[0.51770833 0.48229167]
+[tab] mushroom c=0.3 seed=0
+[0. 1.]
+[0.51895833 0.48104167]
+[tab] mushroom c=0.3 seed=1
+[0. 1.]
+[0.51791667 0.48208333]
+[tab] mushroom c=0.3 seed=2
+[0. 1.]
+[0.51770833 0.48229167]
+[tab] mushroom c=0.5 seed=0
+[0. 1.]
+[0.51895833 0.48104167]
+[tab] mushroom c=0.5 seed=1
+[0. 1.]
+[0.51791667 0.48208333]
+[tab] mushroom c=0.5 seed=2
+[0. 1.]
+[0.51770833 0.48229167]
+[tab] mushroom c=0.7 seed=0
+[0. 1.]
+[0.51895833 0.48104167]
+[tab] mushroom c=0.7 seed=1
+[0. 1.]
+[0.51791667 0.48208333]
+[tab] mushroom c=0.7 seed=2
+[0. 1.]
+[0.51770833 0.48229167]
+[tab] adult c=0.1 seed=0
+[0. 1.]
+[0.75208333 0.24791667]
+[tab] adult c=0.1 seed=1
+[0. 1.]
+[0.74833333 0.25166667]
+[tab] adult c=0.1 seed=2
+[0. 1.]
+[0.75375 0.24625]
+[tab] adult c=0.3 seed=0
+[0. 1.]
+[0.75208333 0.24791667]
+[tab] adult c=0.3 seed=1
+[0. 1.]
+[0.74833333 0.25166667]
+[tab] adult c=0.3 seed=2
+[0. 1.]
+[0.75375 0.24625]
+[tab] adult c=0.5 seed=0
+[0. 1.]
+[0.75208333 0.24791667]
+[tab] adult c=0.5 seed=1
+[0. 1.]
+[0.74833333 0.25166667]
+[tab] adult c=0.5 seed=2
+[0. 1.]
+[0.75375 0.24625]
+[tab] adult c=0.7 seed=0
+[0. 1.]
+[0.75208333 0.24791667]
+Traceback (most recent call last):
+  File "<REPOSITORY_ROOT>/experiments/src/run_official.py", line 101, in <module>
+    main()
+    ~~~~^^
+  File "<REPOSITORY_ROOT>/experiments/src/run_official.py", line 91, in main
+    run_cell(writer, fh, "tab", ds, c, seed)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPOSITORY_ROOT>/experiments/src/run_official.py", line 48, in run_cell
+    pred = train_distpu_official(pu_tr, pu_tr.alpha_true, seed,
+                                 warm_epochs=warm_epochs,
+                                 pu_epochs=pu_epochs, hidden=hidden)
+  File "<REPOSITORY_ROOT>/experiments/src/official_adapters.py", line 153, in train_distpu_official
+    loss = loss_warm(out, Y[idx])
+  File "<REPOSITORY_ROOT>/experiments/src/official_adapters.py", line 144, in loss_warm
+    return base_loss(outputs, labels) + co_mu * loss_entropy(scores[labels != 1])
+                                                             ~~~~~~^^^^^^^^^^^^^
+IndexError: too many indices for tensor of dimension 0
+===== PHASE mnist 10:55:57 =====
+[mnist] c=0.3 seed=0
+[0. 1.]
+[0.50966667 0.49033333]
+[mnist] c=0.3 seed=1
+[0. 1.]
+[0.50641667 0.49358333]
+[mnist] c=0.3 seed=2
+[0. 1.]
+[0.50475 0.49525]
+[mnist] c=0.5 seed=0
+[0. 1.]
+[0.50966667 0.49033333]
+[mnist] c=0.5 seed=1
+[0. 1.]
+[0.50641667 0.49358333]
+[mnist] c=0.5 seed=2
+[0. 1.]
+[0.50475 0.49525]
+done -> <REPOSITORY_ROOT>/experiments/results/official_results.csv
+[fix] adult c=0.7 seed=0
+[0. 1.]
+[0.75208333 0.24791667]
+[fix] adult c=0.7 seed=1
+[0. 1.]
+[0.74833333 0.25166667]
+[fix] adult c=0.7 seed=2
+[0. 1.]
+[0.75375 0.24625]
+[fix] bank c=0.1 seed=0
+[0. 1.]
+[0.88416667 0.11583333]
+[fix] bank c=0.1 seed=1
+[0. 1.]
+[0.879375 0.120625]
+[fix] bank c=0.1 seed=2
+[0. 1.]
+[0.88208333 0.11791667]
+[fix] bank c=0.3 seed=0
+[0. 1.]
+[0.88416667 0.11583333]
+[fix] bank c=0.3 seed=1
+[0. 1.]
+[0.879375 0.120625]
+[fix] bank c=0.3 seed=2
+[0. 1.]
+[0.88208333 0.11791667]
+[fix] bank c=0.5 seed=0
+[0. 1.]
+[0.88416667 0.11583333]
+[fix] bank c=0.5 seed=1
+[0. 1.]
+[0.879375 0.120625]
+[fix] bank c=0.5 seed=2
+[0. 1.]
+[0.88208333 0.11791667]
+[fix] bank c=0.7 seed=0
+[0. 1.]
+[0.88416667 0.11583333]
+[fix] bank c=0.7 seed=1
+[0. 1.]
+[0.879375 0.120625]
+[fix] bank c=0.7 seed=2
+[0. 1.]
+[0.88208333 0.11791667]
+done -> <REPOSITORY_ROOT>/experiments/results/official_results.csv

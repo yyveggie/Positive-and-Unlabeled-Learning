@@ -8,7 +8,9 @@ import matplotlib.pyplot as plt
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 R = os.path.join(HERE, "results")
-OUT = os.path.join(HERE, os.pardir, "paper", "source", "figures")
+# Figures go to figures/ in the folder named by PU_PAPER_SOURCE (the manuscript
+# sources); without that variable they go to experiments/figures.
+OUT = os.path.join(os.environ.get("PU_PAPER_SOURCE") or HERE, "figures")
 os.makedirs(OUT, exist_ok=True)
 
 BLUE, ORANGE, AQUA = "#2a78d6", "#eb6834", "#1baf7a"

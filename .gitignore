@@ -14,6 +14,7 @@ __pycache__/
 
 *.aux
 *.log
+!experiments/results/*_run.log
 *.out
 *.toc
 *.blg
@@ -31,6 +32,7 @@ survey-*.md
 *.pdf
 
 experiments/*.md
+!experiments/statistical_analysis_plan.md
 reproducibility/README.md
 reproducibility/CLAIM_EVIDENCE.md
 .backup_before_arxiv_prune/

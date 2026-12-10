@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import os
 from pathlib import Path
 
 import matplotlib as mpl
@@ -10,7 +11,9 @@ from matplotlib.lines import Line2D
 
 ROOT = Path(__file__).resolve().parents[1]
 RESULTS = ROOT / "results"
-FIGURES = ROOT.parent / "paper" / "source" / "figures"
+# Figures go to figures/ in the folder named by PU_PAPER_SOURCE (the manuscript
+# sources); without that variable they go to experiments/figures.
+FIGURES = Path(os.environ.get("PU_PAPER_SOURCE") or ROOT) / "figures"
 FIGURES.mkdir(exist_ok=True)
 
 BLUE, ORANGE, GREEN = "#2a78d6", "#eb6834", "#1baf7a"

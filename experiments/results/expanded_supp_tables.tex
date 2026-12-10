@@ -1,0 +1,229 @@
+% ---- prior-sensitivity
+\begin{table}[htbp]
+\centering
+\caption{Prior misspecification across five objectives. Each cell is the mean test balanced accuracy over 21 datasets and five seeds at $c_{\mathrm{nom}}=0.5$ after PU-only model selection, with the objective given $k\alpha$ in place of the true prior. The $\Delta$ columns give the change relative to the true-prior condition in balanced accuracy and in test AUC.}
+\label{tab:supp-prior-sensitivity}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+ & \multicolumn{5}{c}{Balanced accuracy at} & \multicolumn{2}{c}{$\Delta$ bacc} & \multicolumn{2}{c}{$\Delta$ AUC} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-8}\cmidrule(l){9-10}
+Objective & $0.5\alpha$ & $0.75\alpha$ & $\alpha$ & $1.25\alpha$ & $1.5\alpha$ & $0.5\alpha$ & $1.5\alpha$ & $0.5\alpha$ & $1.5\alpha$ \\
+\midrule
+uPU & 0.580 & 0.785 & 0.839 & 0.859 & 0.865 & $-0.259$ & $+0.026$ & $-0.139$ & $+0.012$ \\
+nnPU & 0.587 & 0.803 & 0.865 & 0.861 & 0.829 & $-0.278$ & $-0.036$ & $-0.147$ & $-0.009$ \\
+CVIR & 0.829 & 0.859 & 0.890 & 0.876 & 0.839 & $-0.061$ & $-0.051$ & $-0.004$ & $-0.031$ \\
+DC-PU & 0.827 & 0.869 & 0.886 & 0.869 & 0.838 & $-0.059$ & $-0.049$ & $-0.027$ & $-0.020$ \\
+ImbPU & 0.869 & 0.875 & 0.886 & 0.870 & 0.837 & $-0.017$ & $-0.049$ & $-0.010$ & $-0.013$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ---- prior-by-dataset
+\begin{table}[htbp]
+\centering
+\caption{Change from the true-prior condition, by dataset in order of the true prior (same runs as Table~\ref{tab:supp-prior-sensitivity}): uPU and nnPU at $1.5\alpha$, and ImbPU at $0.5\alpha$. The cost-ratio identity predicts a balanced-accuracy gain at $1.5\alpha$ for $\alpha<0.4$ and a loss above.}
+\label{tab:supp-prior-by-dataset}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcrrrrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{nnPU, $1.5\alpha$} & \multicolumn{2}{c}{uPU, $1.5\alpha$} & ImbPU, $0.5\alpha$ \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(l){7-7}
+Dataset & $\alpha$ & $\Delta$ bacc & $\Delta$ AUC & $\Delta$ bacc & $\Delta$ AUC & $\Delta$ bacc \\
+\midrule
+Page Blocks & 0.10 & $+0.129$ & $+0.151$ & $+0.071$ & $+0.118$ & $-0.007$ \\
+Bank & 0.12 & $+0.134$ & $+0.046$ & $+0.044$ & $+0.051$ & $+0.003$ \\
+Shuttle & 0.22 & $-0.036$ & $-0.005$ & $-0.001$ & $+0.001$ & $+0.008$ \\
+Wine & 0.25 & $-0.038$ & $-0.001$ & $+0.003$ & $+0.001$ & $-0.001$ \\
+Adult & 0.25 & $+0.075$ & $+0.004$ & $+0.059$ & $+0.006$ & $-0.001$ \\
+Fashion-MNIST & 0.30 & $-0.019$ & $-0.017$ & $+0.045$ & $+0.018$ & $-0.004$ \\
+Grid Stability & 0.36 & $-0.025$ & $-0.031$ & $+0.045$ & $+0.024$ & $-0.006$ \\
+Breast & 0.37 & $-0.026$ & $-0.013$ & $+0.014$ & $+0.003$ & $-0.003$ \\
+Spambase & 0.39 & $-0.068$ & $0.000$ & $+0.019$ & $+0.004$ & $-0.014$ \\
+CIFAR-10 & 0.40 & $-0.048$ & $-0.002$ & $+0.021$ & $+0.009$ & $-0.015$ \\
+Avila & 0.41 & $+0.011$ & $-0.001$ & $+0.024$ & $+0.007$ & $+0.002$ \\
+USPS & 0.42 & $-0.076$ & $-0.024$ & $+0.019$ & $+0.006$ & $-0.020$ \\
+Image Segm. & 0.43 & $-0.096$ & $0.000$ & $+0.009$ & $-0.002$ & $+0.004$ \\
+Landsat & 0.44 & $-0.114$ & $-0.024$ & $+0.007$ & $+0.004$ & $-0.003$ \\
+Concrete & 0.48 & $-0.052$ & $-0.037$ & $+0.024$ & $+0.012$ & $+0.002$ \\
+Splice & 0.48 & $-0.116$ & $-0.013$ & $+0.055$ & $-0.010$ & $-0.136$ \\
+Mushroom & 0.48 & $-0.060$ & $-0.013$ & $+0.005$ & $0.000$ & $-0.005$ \\
+Letter & 0.49 & $-0.066$ & $-0.105$ & $-0.007$ & $-0.059$ & $-0.013$ \\
+MNIST & 0.49 & $-0.135$ & $-0.017$ & $+0.034$ & $+0.032$ & $-0.058$ \\
+Cover Type & 0.49 & $-0.049$ & $-0.030$ & $+0.010$ & $+0.007$ & $0.000$ \\
+20 Newsgroups & 0.56 & $-0.084$ & $-0.049$ & $+0.040$ & $+0.023$ & $-0.083$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ---- expanded-datasets
+\begin{table}[htbp]
+\centering
+\caption{The 21 tasks of the expanded benchmark. $n$ and $d$ are the rows used (at most 8000, subsampled per seed) and the number of features; $\alpha^{\ast}$ is the mean training prior and $\hat\alpha$ the mean BBE estimate over the 20 cells of each dataset. Sources name a published PU benchmark that used the dataset; their binarization is used where they state one.}
+\label{tab:supp-expanded-datasets}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llp{0.33\textwidth}rrrr@{}}
+\toprule
+Dataset & Source & Positive class & $n$ & $d$ & $\alpha^{\ast}$ & $\hat\alpha$ \\
+\midrule
+Breast & -- & malignant & 569 & 30 & 0.372 & 0.442 \\
+Spambase & -- & spam & 4601 & 57 & 0.394 & 0.545 \\
+Mushroom & -- & poisonous & 8000 & 94 & 0.482 & 0.482 \\
+Adult & -- & income >50K & 8000 & 97 & 0.248 & 0.497 \\
+Bank & -- & subscribed & 8000 & 42 & 0.118 & 0.444 \\
+MNIST & \cite{kiryo2017nnpu} & even digits & 8000 & 784 & 0.489 & 0.621 \\
+CIFAR-10 & \cite{kiryo2017nnpu}; \cite{chen2020vpu} & airplane, automobile, ship, truck & 8000 & 512 & 0.398 & 0.427 \\
+20 Newsgroups & \cite{kiryo2017nnpu} & alt., comp., misc., rec. & 8000 & 384 & 0.564 & 0.799 \\
+Cover Type & \cite{bekker2019sarem} & Lodgepole Pine & 8000 & 54 & 0.495 & 0.798 \\
+Image Segm. & \cite{bekker2019sarem} & sky, grass, foliage & 2310 & 18 & 0.429 & 0.486 \\
+Splice & \cite{bekker2019sarem} & EI or IE junction & 3190 & 227 & 0.481 & 0.673 \\
+Page Blocks & \cite{chen2020vpu}; \cite{ivanov2020dedpul}; \cite{garg2021bbe} & non-text & 5473 & 10 & 0.102 & 0.180 \\
+Grid Stability & \cite{chen2020vpu} & stable & 8000 & 12 & 0.360 & 0.491 \\
+Avila & \cite{chen2020vpu} & class A & 8000 & 10 & 0.411 & 0.674 \\
+Fashion-MNIST & \cite{chen2020vpu} & trouser, coat, sneaker & 8000 & 784 & 0.300 & 0.441 \\
+Landsat & \cite{ivanov2020dedpul}; \cite{garg2021bbe} & classes 4, 5, 7 & 6430 & 36 & 0.442 & 0.502 \\
+Shuttle & \cite{ivanov2020dedpul}; \cite{garg2021bbe} & classes 2--7 & 8000 & 9 & 0.216 & 0.224 \\
+Wine & \cite{ivanov2020dedpul}; \cite{garg2021bbe} & red & 6497 & 11 & 0.246 & 0.268 \\
+Concrete & \cite{ivanov2020dedpul}; \cite{garg2021bbe} & strength above mean & 1030 & 8 & 0.476 & 0.642 \\
+USPS & \cite{wang2026bench} & digits 4, 5, 7, 8, 9 & 8000 & 256 & 0.419 & 0.483 \\
+Letter & \cite{wang2026bench} & B C H I J K L O R S V W Z & 8000 & 16 & 0.486 & 0.686 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ---- expanded-bacc
+\begin{landscape}
+\begin{table}[p]
+\centering
+\caption{Test balanced accuracy per dataset after Lee--Liu selection from 24 configurations, averaged over $c_{\mathrm{nom}}\in\{0.1,0.3,0.5,0.7\}$ and five seeds. The first twelve columns are deployable; the last six receive the true prior. Boldface marks the best deployable value per row. Abbreviations: UN $U$-as-negative, WCE weighted CE, EN Elkan--Noto, BPS balanced $P$-vs-$U$ (sigmoid), B- BBE prior, Hol HolisticPU, Imb ImbPU, DC DC-PU, Dist Dist-PU.}
+\label{tab:supp-expanded-bacc}
+\scriptsize
+\setlength{\tabcolsep}{1.7pt}
+\begin{tabular}{@{}lcccccccccccc|cccccc@{}}
+\toprule
+Dataset & UN & WCE & EN & BPS & B-uPU & B-nn & B-Imb & B-CV & B-DC & VPU & Hol & B-Dist & uPU & nnPU & Imb & CVIR & DC & Dist \\
+\midrule
+Breast & 0.886 & 0.914 & 0.896 & 0.907 & 0.910 & 0.907 & \textbf{0.922} & 0.922 & 0.903 & 0.868 & 0.792 & 0.875 & 0.895 & 0.920 & 0.925 & 0.930 & 0.924 & 0.902 \\
+Spambase & 0.892 & 0.868 & 0.893 & 0.902 & 0.901 & 0.882 & 0.887 & 0.882 & 0.873 & 0.886 & \textbf{0.903} & 0.877 & 0.894 & 0.898 & 0.905 & 0.914 & 0.910 & 0.907 \\
+Mushroom & 0.977 & 0.993 & 0.992 & 0.988 & 0.983 & 0.994 & 0.993 & 0.993 & 0.995 & 0.991 & 0.991 & \textbf{0.996} & 0.985 & 0.994 & 0.995 & 0.994 & 0.996 & 0.996 \\
+Adult & 0.778 & 0.767 & 0.775 & 0.777 & 0.777 & 0.778 & 0.781 & 0.779 & 0.772 & 0.777 & \textbf{0.782} & 0.779 & 0.702 & 0.718 & 0.782 & 0.781 & 0.787 & 0.762 \\
+Bank & 0.738 & 0.767 & 0.758 & 0.741 & 0.736 & 0.773 & 0.777 & 0.779 & 0.778 & 0.756 & \textbf{0.799} & 0.781 & 0.546 & 0.631 & 0.759 & 0.763 & 0.782 & 0.677 \\
+MNIST & 0.779 & \textbf{0.889} & 0.873 & 0.864 & 0.875 & 0.844 & 0.847 & 0.863 & 0.848 & 0.824 & 0.889 & 0.865 & 0.861 & 0.892 & 0.897 & 0.894 & 0.895 & 0.913 \\
+CIFAR-10 & 0.891 & 0.982 & 0.953 & 0.976 & 0.973 & 0.982 & 0.979 & 0.986 & 0.984 & 0.973 & 0.979 & \textbf{0.989} & 0.972 & 0.980 & 0.985 & 0.987 & 0.987 & 0.987 \\
+20 Newsgroups & 0.713 & 0.807 & 0.783 & 0.789 & \textbf{0.832} & 0.765 & 0.763 & 0.765 & 0.762 & 0.822 & 0.818 & 0.655 & 0.806 & 0.839 & 0.837 & 0.839 & 0.840 & 0.834 \\
+Cover Type & 0.720 & 0.689 & 0.706 & \textbf{0.724} & 0.708 & 0.657 & 0.669 & 0.644 & 0.659 & 0.706 & 0.676 & 0.622 & 0.727 & 0.730 & 0.733 & 0.705 & 0.727 & 0.713 \\
+Image Segm. & 0.929 & 0.929 & 0.930 & \textbf{0.934} & 0.933 & 0.921 & 0.922 & 0.924 & 0.919 & 0.926 & 0.920 & 0.922 & 0.923 & 0.930 & 0.936 & 0.943 & 0.925 & 0.932 \\
+Splice & 0.792 & 0.816 & 0.811 & 0.813 & 0.816 & 0.788 & 0.806 & 0.828 & 0.794 & 0.734 & \textbf{0.849} & 0.804 & 0.798 & 0.857 & 0.843 & 0.837 & 0.846 & 0.874 \\
+Page Blocks & 0.888 & 0.912 & 0.895 & 0.912 & 0.855 & 0.901 & 0.918 & \textbf{0.929} & 0.904 & 0.900 & 0.929 & 0.886 & 0.762 & 0.802 & 0.919 & 0.921 & 0.904 & 0.838 \\
+Grid Stability & 0.853 & \textbf{0.885} & 0.874 & 0.859 & 0.853 & 0.826 & 0.833 & 0.858 & 0.820 & 0.855 & 0.863 & 0.831 & 0.819 & 0.841 & 0.865 & 0.875 & 0.840 & 0.847 \\
+Avila & 0.749 & 0.749 & \textbf{0.760} & 0.748 & 0.752 & 0.720 & 0.720 & 0.733 & 0.715 & 0.751 & 0.713 & 0.677 & 0.722 & 0.728 & 0.748 & 0.762 & 0.739 & 0.725 \\
+Fashion-MNIST & 0.828 & \textbf{0.871} & 0.858 & 0.857 & 0.843 & 0.851 & 0.851 & 0.863 & 0.847 & 0.848 & 0.868 & 0.868 & 0.817 & 0.857 & 0.874 & 0.869 & 0.869 & 0.876 \\
+Landsat & 0.921 & 0.922 & 0.923 & 0.921 & 0.922 & 0.914 & 0.915 & 0.919 & 0.901 & 0.919 & 0.919 & \textbf{0.924} & 0.920 & 0.928 & 0.929 & 0.935 & 0.923 & 0.932 \\
+Shuttle & 0.988 & 0.991 & 0.988 & 0.991 & 0.988 & 0.987 & 0.985 & 0.991 & 0.982 & \textbf{0.993} & 0.989 & 0.967 & 0.988 & 0.986 & 0.988 & 0.992 & 0.981 & 0.965 \\
+Wine & 0.980 & 0.978 & 0.982 & 0.984 & 0.985 & 0.982 & 0.985 & 0.987 & 0.986 & 0.976 & 0.987 & \textbf{0.990} & 0.978 & 0.986 & 0.989 & 0.988 & 0.989 & 0.988 \\
+Concrete & 0.761 & \textbf{0.804} & 0.800 & 0.787 & 0.803 & 0.778 & 0.786 & 0.778 & 0.780 & 0.764 & 0.642 & 0.705 & 0.777 & 0.795 & 0.799 & 0.808 & 0.802 & 0.788 \\
+USPS & 0.908 & 0.933 & 0.940 & 0.921 & 0.917 & 0.925 & 0.925 & \textbf{0.943} & 0.925 & 0.927 & 0.933 & 0.942 & 0.908 & 0.936 & 0.942 & 0.945 & 0.944 & 0.950 \\
+Letter & 0.791 & 0.834 & \textbf{0.835} & 0.773 & 0.773 & 0.741 & 0.759 & 0.753 & 0.745 & 0.805 & 0.730 & 0.704 & 0.763 & 0.779 & 0.788 & 0.806 & 0.781 & 0.754 \\
+\midrule
+Mean & 0.846 & 0.872 & 0.868 & 0.865 & 0.864 & 0.853 & 0.858 & 0.863 & 0.852 & 0.857 & 0.856 & 0.841 & 0.836 & 0.858 & 0.878 & 0.880 & 0.876 & 0.865 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\end{landscape}
+
+% ---- expanded-auc
+\begin{landscape}
+\begin{table}[p]
+\centering
+\caption{Test AUC per dataset after Lee--Liu selection from 24 configurations, averaged over $c_{\mathrm{nom}}\in\{0.1,0.3,0.5,0.7\}$ and five seeds. The first twelve columns are deployable; the last six receive the true prior. Boldface marks the best deployable value per row. Abbreviations: UN $U$-as-negative, WCE weighted CE, EN Elkan--Noto, BPS balanced $P$-vs-$U$ (sigmoid), B- BBE prior, Hol HolisticPU, Imb ImbPU, DC DC-PU, Dist Dist-PU.}
+\label{tab:supp-expanded-auc}
+\scriptsize
+\setlength{\tabcolsep}{1.7pt}
+\begin{tabular}{@{}lcccccccccccc|cccccc@{}}
+\toprule
+Dataset & UN & WCE & EN & BPS & B-uPU & B-nn & B-Imb & B-CV & B-DC & VPU & Hol & B-Dist & uPU & nnPU & Imb & CVIR & DC & Dist \\
+\midrule
+Breast & 0.980 & 0.978 & 0.978 & 0.978 & 0.978 & 0.980 & \textbf{0.983} & 0.983 & 0.980 & 0.969 & 0.921 & 0.947 & 0.974 & 0.981 & 0.985 & 0.983 & 0.980 & 0.974 \\
+Spambase & \textbf{0.958} & 0.944 & 0.957 & 0.957 & 0.957 & 0.953 & 0.952 & 0.952 & 0.952 & 0.955 & 0.954 & 0.954 & 0.955 & 0.952 & 0.957 & 0.960 & 0.954 & 0.958 \\
+Mushroom & 0.999 & 0.998 & 0.999 & 0.997 & 0.996 & 0.997 & 0.997 & 0.998 & 0.999 & 0.998 & 0.998 & \textbf{0.999} & 0.996 & 0.997 & 0.997 & 0.998 & 0.998 & 0.998 \\
+Adult & 0.865 & 0.849 & 0.854 & 0.864 & 0.863 & 0.855 & 0.859 & 0.854 & 0.852 & 0.862 & 0.864 & \textbf{0.874} & 0.862 & 0.859 & 0.866 & 0.864 & 0.868 & 0.874 \\
+Bank & 0.841 & 0.844 & 0.837 & 0.832 & 0.839 & 0.851 & 0.853 & 0.847 & 0.863 & 0.854 & \textbf{0.874} & 0.872 & 0.780 & 0.821 & 0.847 & 0.852 & 0.858 & 0.860 \\
+MNIST & 0.936 & 0.950 & 0.941 & 0.908 & 0.925 & 0.936 & 0.943 & 0.933 & 0.941 & 0.942 & 0.946 & \textbf{0.962} & 0.919 & 0.943 & 0.948 & 0.949 & 0.948 & 0.961 \\
+CIFAR-10 & 0.997 & 0.997 & 0.997 & 0.991 & 0.991 & 0.996 & 0.993 & 0.999 & 0.999 & 0.999 & 0.998 & \textbf{0.999} & 0.994 & 0.995 & 0.996 & 0.999 & 0.998 & 0.999 \\
+20 Newsgroups & 0.867 & 0.886 & 0.868 & 0.877 & \textbf{0.895} & 0.873 & 0.878 & 0.872 & 0.873 & 0.886 & 0.877 & 0.894 & 0.887 & 0.897 & 0.896 & 0.895 & 0.896 & 0.906 \\
+Cover Type & 0.801 & 0.795 & \textbf{0.802} & 0.784 & 0.759 & 0.735 & 0.750 & 0.683 & 0.723 & 0.795 & 0.760 & 0.767 & 0.787 & 0.786 & 0.786 & 0.754 & 0.781 & 0.795 \\
+Image Segm. & 0.969 & 0.977 & \textbf{0.980} & 0.952 & 0.954 & 0.951 & 0.954 & 0.973 & 0.951 & 0.978 & 0.969 & 0.956 & 0.948 & 0.953 & 0.953 & 0.980 & 0.948 & 0.956 \\
+Splice & 0.904 & 0.912 & 0.920 & 0.910 & 0.917 & 0.906 & 0.912 & 0.912 & 0.912 & 0.906 & 0.928 & \textbf{0.956} & 0.911 & 0.929 & 0.917 & 0.915 & 0.918 & 0.945 \\
+Page Blocks & 0.953 & 0.947 & 0.949 & 0.938 & 0.888 & 0.936 & 0.951 & 0.955 & 0.928 & 0.944 & \textbf{0.969} & 0.935 & 0.762 & 0.806 & 0.948 & 0.956 & 0.924 & 0.884 \\
+Grid Stability & 0.947 & \textbf{0.956} & 0.954 & 0.943 & 0.941 & 0.919 & 0.921 & 0.940 & 0.905 & 0.944 & 0.948 & 0.939 & 0.923 & 0.931 & 0.940 & 0.955 & 0.918 & 0.933 \\
+Avila & 0.841 & 0.840 & \textbf{0.843} & 0.806 & 0.804 & 0.785 & 0.782 & 0.798 & 0.775 & 0.832 & 0.790 & 0.787 & 0.793 & 0.792 & 0.804 & 0.826 & 0.794 & 0.799 \\
+Fashion-MNIST & 0.942 & 0.941 & 0.941 & 0.937 & 0.934 & 0.925 & 0.928 & 0.933 & 0.922 & \textbf{0.944} & 0.944 & 0.942 & 0.923 & 0.941 & 0.944 & 0.947 & 0.941 & 0.947 \\
+Landsat & 0.978 & 0.973 & 0.977 & 0.972 & 0.975 & 0.968 & 0.970 & 0.975 & 0.969 & \textbf{0.983} & 0.978 & 0.979 & 0.974 & 0.973 & 0.973 & 0.980 & 0.971 & 0.980 \\
+Shuttle & 0.995 & 0.994 & 0.995 & 0.994 & 0.993 & 0.994 & 0.993 & 0.995 & 0.992 & \textbf{0.998} & 0.996 & 0.989 & 0.992 & 0.994 & 0.994 & 0.995 & 0.992 & 0.989 \\
+Wine & 0.996 & 0.994 & 0.995 & 0.995 & 0.996 & 0.995 & 0.996 & 0.996 & 0.995 & 0.993 & 0.996 & \textbf{0.996} & 0.995 & 0.996 & 0.996 & 0.996 & 0.996 & 0.996 \\
+Concrete & 0.887 & 0.879 & \textbf{0.896} & 0.879 & 0.875 & 0.876 & 0.882 & 0.858 & 0.879 & 0.886 & 0.709 & 0.834 & 0.877 & 0.883 & 0.882 & 0.889 & 0.879 & 0.873 \\
+USPS & 0.983 & 0.979 & 0.982 & 0.967 & 0.962 & 0.975 & 0.977 & 0.981 & 0.980 & 0.983 & 0.980 & \textbf{0.987} & 0.957 & 0.975 & 0.981 & 0.984 & 0.983 & 0.987 \\
+Letter & 0.894 & \textbf{0.910} & 0.909 & 0.837 & 0.817 & 0.764 & 0.811 & 0.782 & 0.779 & 0.889 & 0.778 & 0.750 & 0.823 & 0.836 & 0.848 & 0.872 & 0.837 & 0.823 \\
+\midrule
+Mean & 0.930 & 0.931 & 0.932 & 0.920 & 0.917 & 0.913 & 0.918 & 0.915 & 0.913 & 0.930 & 0.913 & 0.920 & 0.906 & 0.916 & 0.926 & 0.931 & 0.923 & 0.926 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\end{landscape}
+
+% ---- expanded-pairwise
+\begin{table}[htbp]
+\centering
+\caption{Pairwise contrasts among the twelve deployable methods, in average-rank order: mean balanced-accuracy difference (row minus column, $\times100$) over the 21 dataset means. Boldface marks contrasts that survive Holm correction of the 66 exact two-sided Wilcoxon signed-rank tests at $0.05$. Abbreviations as in Table~\ref{tab:supp-expanded-bacc}.}
+\label{tab:supp-expanded-pairwise}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrrrrrrrr@{}}
+\toprule
+ & WCE & B-CV & EN & Hol & BPS & B-uPU & B-Imb & B-Dist & VPU & B-nn & B-DC \\
+\midrule
+B-CV & $-0.9$ &  &  &  &  &  &  &  &  &  &  \\
+EN & $-0.4$ & $+0.5$ &  &  &  &  &  &  &  &  &  \\
+Hol & $-1.6$ & $-0.7$ & $-1.2$ &  &  &  &  &  &  &  &  \\
+BPS & $-0.7$ & $+0.2$ & $-0.3$ & $+0.9$ &  &  &  &  &  &  &  \\
+B-uPU & $-0.8$ & $+0.1$ & $-0.4$ & $+0.8$ & $-0.1$ &  &  &  &  &  &  \\
+B-Imb & $-1.3$ & $-0.5$ & $-1.0$ & $+0.2$ & $-0.7$ & $-0.5$ &  &  &  &  &  \\
+B-Dist & $-3.1$ & $-2.2$ & $-2.7$ & $-1.5$ & $-2.4$ & $-2.3$ & $-1.7$ &  &  &  &  \\
+VPU & $-1.4$ & $-0.6$ & $-1.1$ & $+0.1$ & $-0.8$ & $-0.6$ & $-0.1$ & $+1.6$ &  &  &  \\
+B-nn & $-1.8$ & $\mathbf{-1.0}$ & $-1.5$ & $-0.3$ & $-1.2$ & $-1.0$ & $-0.5$ & $+1.2$ & $-0.4$ &  &  \\
+B-DC & $-2.0$ & $\mathbf{-1.1}$ & $-1.6$ & $-0.4$ & $-1.3$ & $-1.2$ & $-0.6$ & $+1.1$ & $-0.5$ & $-0.1$ &  \\
+UN & $-2.6$ & $-1.7$ & $\mathbf{-2.2}$ & $-1.0$ & $\mathbf{-1.9}$ & $-1.8$ & $-1.3$ & $+0.5$ & $-1.1$ & $-0.7$ & $-0.6$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ---- expanded-tests
+\begin{table}[htbp]
+\centering
+\caption{Pre-specified equivalence and theory tests. Equivalence: two one-sided paired $t$ tests on the 21 dataset-level differences in balanced accuracy, margin $\pm0.01$, Holm-corrected within each family; the interval is the 90\% interval of the mean difference. T1 and T2: one-sided Spearman tests across datasets, Holm-corrected over uPU and nnPU. Abbreviations as in Table~\ref{tab:supp-expanded-bacc}.}
+\label{tab:supp-expanded-tests}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrlll@{}}
+\toprule
+Contrast & Mean & 90\% interval & Holm $p$ & Conclusion \\
+\midrule
+E1: BPS $-$ BBE$\to$ImbPU & $+0.0067$ & $[-0.0002, +0.0136]$ & 0.633 & not shown \\
+E2: BBE$\to$ImbPU $-$ ImbPU & $-0.0198$ & $[-0.0282, -0.0113]$ & 1.000 & not shown \\
+E3: BPS $-$ ImbPU & $-0.0130$ & $[-0.0176, -0.0084]$ & 1.000 & not shown \\
+T3: ImbPU at $0.5\alpha^{\ast}$ $-$ at $\alpha^{\ast}$ & $-0.0167$ & $[-0.0298, -0.0037]$ & 1.000 & not shown \\
+T3: ImbPU at $0.75\alpha^{\ast}$ $-$ at $\alpha^{\ast}$ & $-0.0109$ & $[-0.0185, -0.0033]$ & 1.000 & not shown \\
+\midrule
+Prediction & \multicolumn{2}{l}{Spearman $\rho$} & Holm $p$ & \\
+\midrule
+T1 (uPU): BBE gain rises as $\hat\alpha\to1/2$ & \multicolumn{2}{l}{$+0.39$} & 0.039 & \\
+T1 (nnPU): BBE gain rises as $\hat\alpha\to1/2$ & \multicolumn{2}{l}{$+0.68$} & $<0.001$ & \\
+T2 (uPU): gain at $1.5\alpha^{\ast}$ falls with $\alpha^{\ast}$ & \multicolumn{2}{l}{$-0.24$} & 0.143 & \\
+T2 (nnPU): gain at $1.5\alpha^{\ast}$ falls with $\alpha^{\ast}$ & \multicolumn{2}{l}{$-0.76$} & $<0.001$ & \\
+\bottomrule
+\end{tabular}
+\end{table}
+

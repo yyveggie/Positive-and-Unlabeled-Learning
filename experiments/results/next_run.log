@@ -1,0 +1,308 @@
+===== PHASE p15 09:39:36 =====
+[p15] breast c=0.1 seed=0
+[p15] breast c=0.1 seed=1
+[p15] breast c=0.1 seed=2
+[p15] breast c=0.3 seed=0
+[p15] breast c=0.3 seed=1
+[p15] breast c=0.3 seed=2
+[p15] breast c=0.5 seed=0
+[p15] breast c=0.5 seed=1
+[p15] breast c=0.5 seed=2
+[p15] breast c=0.7 seed=0
+[p15] breast c=0.7 seed=1
+[p15] breast c=0.7 seed=2
+[p15] spambase c=0.1 seed=0
+[p15] spambase c=0.1 seed=1
+[p15] spambase c=0.1 seed=2
+[p15] spambase c=0.3 seed=0
+[p15] spambase c=0.3 seed=1
+[p15] spambase c=0.3 seed=2
+[p15] spambase c=0.5 seed=0
+[p15] spambase c=0.5 seed=1
+[p15] spambase c=0.5 seed=2
+[p15] spambase c=0.7 seed=0
+[p15] spambase c=0.7 seed=1
+[p15] spambase c=0.7 seed=2
+[p15] mushroom c=0.1 seed=0
+[p15] mushroom c=0.1 seed=1
+[p15] mushroom c=0.1 seed=2
+[p15] mushroom c=0.3 seed=0
+[p15] mushroom c=0.3 seed=1
+[p15] mushroom c=0.3 seed=2
+[p15] mushroom c=0.5 seed=0
+[p15] mushroom c=0.5 seed=1
+[p15] mushroom c=0.5 seed=2
+[p15] mushroom c=0.7 seed=0
+[p15] mushroom c=0.7 seed=1
+[p15] mushroom c=0.7 seed=2
+[p15] adult c=0.1 seed=0
+[p15] adult c=0.1 seed=1
+[p15] adult c=0.1 seed=2
+[p15] adult c=0.3 seed=0
+[p15] adult c=0.3 seed=1
+[p15] adult c=0.3 seed=2
+[p15] adult c=0.5 seed=0
+[p15] adult c=0.5 seed=1
+[p15] adult c=0.5 seed=2
+[p15] adult c=0.7 seed=0
+[p15] adult c=0.7 seed=1
+[p15] adult c=0.7 seed=2
+[p15] bank c=0.1 seed=0
+[p15] bank c=0.1 seed=1
+[p15] bank c=0.1 seed=2
+[p15] bank c=0.3 seed=0
+[p15] bank c=0.3 seed=1
+[p15] bank c=0.3 seed=2
+[p15] bank c=0.5 seed=0
+[p15] bank c=0.5 seed=1
+[p15] bank c=0.5 seed=2
+[p15] bank c=0.7 seed=0
+[p15] bank c=0.7 seed=1
+[p15] bank c=0.7 seed=2
+p15 done -> <REPOSITORY_ROOT>/experiments/results/p15_results.csv
+===== PHASE e3 09:40:28 =====
+[e3] breast seed=0 nnpu x0.5
+[e3] breast seed=0 nnpu x0.75
+[e3] breast seed=0 nnpu x1.0
+[e3] breast seed=0 nnpu x1.25
+[e3] breast seed=0 nnpu x1.5
+[e3] breast seed=0 upu x0.5
+[e3] breast seed=0 upu x0.75
+[e3] breast seed=0 upu x1.0
+[e3] breast seed=0 upu x1.25
+[e3] breast seed=0 upu x1.5
+[e3] breast seed=1 nnpu x0.5
+[e3] breast seed=1 nnpu x0.75
+[e3] breast seed=1 nnpu x1.0
+[e3] breast seed=1 nnpu x1.25
+[e3] breast seed=1 nnpu x1.5
+[e3] breast seed=1 upu x0.5
+[e3] breast seed=1 upu x0.75
+[e3] breast seed=1 upu x1.0
+[e3] breast seed=1 upu x1.25
+[e3] breast seed=1 upu x1.5
+[e3] breast seed=2 nnpu x0.5
+[e3] breast seed=2 nnpu x0.75
+[e3] breast seed=2 nnpu x1.0
+[e3] breast seed=2 nnpu x1.25
+[e3] breast seed=2 nnpu x1.5
+[e3] breast seed=2 upu x0.5
+[e3] breast seed=2 upu x0.75
+[e3] breast seed=2 upu x1.0
+[e3] breast seed=2 upu x1.25
+[e3] breast seed=2 upu x1.5
+[e3] spambase seed=0 nnpu x0.5
+[e3] spambase seed=0 nnpu x0.75
+[e3] spambase seed=0 nnpu x1.0
+[e3] spambase seed=0 nnpu x1.25
+[e3] spambase seed=0 nnpu x1.5
+[e3] spambase seed=0 upu x0.5
+[e3] spambase seed=0 upu x0.75
+[e3] spambase seed=0 upu x1.0
+[e3] spambase seed=0 upu x1.25
+[e3] spambase seed=0 upu x1.5
+[e3] spambase seed=1 nnpu x0.5
+[e3] spambase seed=1 nnpu x0.75
+[e3] spambase seed=1 nnpu x1.0
+[e3] spambase seed=1 nnpu x1.25
+[e3] spambase seed=1 nnpu x1.5
+[e3] spambase seed=1 upu x0.5
+[e3] spambase seed=1 upu x0.75
+[e3] spambase seed=1 upu x1.0
+[e3] spambase seed=1 upu x1.25
+[e3] spambase seed=1 upu x1.5
+[e3] spambase seed=2 nnpu x0.5
+[e3] spambase seed=2 nnpu x0.75
+[e3] spambase seed=2 nnpu x1.0
+[e3] spambase seed=2 nnpu x1.25
+[e3] spambase seed=2 nnpu x1.5
+[e3] spambase seed=2 upu x0.5
+[e3] spambase seed=2 upu x0.75
+[e3] spambase seed=2 upu x1.0
+[e3] spambase seed=2 upu x1.25
+[e3] spambase seed=2 upu x1.5
+[e3] mushroom seed=0 nnpu x0.5
+[e3] mushroom seed=0 nnpu x0.75
+[e3] mushroom seed=0 nnpu x1.0
+[e3] mushroom seed=0 nnpu x1.25
+[e3] mushroom seed=0 nnpu x1.5
+[e3] mushroom seed=0 upu x0.5
+[e3] mushroom seed=0 upu x0.75
+[e3] mushroom seed=0 upu x1.0
+[e3] mushroom seed=0 upu x1.25
+[e3] mushroom seed=0 upu x1.5
+[e3] mushroom seed=1 nnpu x0.5
+[e3] mushroom seed=1 nnpu x0.75
+[e3] mushroom seed=1 nnpu x1.0
+[e3] mushroom seed=1 nnpu x1.25
+[e3] mushroom seed=1 nnpu x1.5
+[e3] mushroom seed=1 upu x0.5
+[e3] mushroom seed=1 upu x0.75
+[e3] mushroom seed=1 upu x1.0
+[e3] mushroom seed=1 upu x1.25
+[e3] mushroom seed=1 upu x1.5
+[e3] mushroom seed=2 nnpu x0.5
+[e3] mushroom seed=2 nnpu x0.75
+[e3] mushroom seed=2 nnpu x1.0
+[e3] mushroom seed=2 nnpu x1.25
+[e3] mushroom seed=2 nnpu x1.5
+[e3] mushroom seed=2 upu x0.5
+[e3] mushroom seed=2 upu x0.75
+[e3] mushroom seed=2 upu x1.0
+[e3] mushroom seed=2 upu x1.25
+[e3] mushroom seed=2 upu x1.5
+[e3] adult seed=0 nnpu x0.5
+[e3] adult seed=0 nnpu x0.75
+[e3] adult seed=0 nnpu x1.0
+[e3] adult seed=0 nnpu x1.25
+[e3] adult seed=0 nnpu x1.5
+[e3] adult seed=0 upu x0.5
+[e3] adult seed=0 upu x0.75
+[e3] adult seed=0 upu x1.0
+[e3] adult seed=0 upu x1.25
+[e3] adult seed=0 upu x1.5
+[e3] adult seed=1 nnpu x0.5
+[e3] adult seed=1 nnpu x0.75
+[e3] adult seed=1 nnpu x1.0
+[e3] adult seed=1 nnpu x1.25
+[e3] adult seed=1 nnpu x1.5
+[e3] adult seed=1 upu x0.5
+[e3] adult seed=1 upu x0.75
+[e3] adult seed=1 upu x1.0
+[e3] adult seed=1 upu x1.25
+[e3] adult seed=1 upu x1.5
+[e3] adult seed=2 nnpu x0.5
+[e3] adult seed=2 nnpu x0.75
+[e3] adult seed=2 nnpu x1.0
+[e3] adult seed=2 nnpu x1.25
+[e3] adult seed=2 nnpu x1.5
+[e3] adult seed=2 upu x0.5
+[e3] adult seed=2 upu x0.75
+[e3] adult seed=2 upu x1.0
+[e3] adult seed=2 upu x1.25
+[e3] adult seed=2 upu x1.5
+[e3] bank seed=0 nnpu x0.5
+[e3] bank seed=0 nnpu x0.75
+[e3] bank seed=0 nnpu x1.0
+[e3] bank seed=0 nnpu x1.25
+[e3] bank seed=0 nnpu x1.5
+[e3] bank seed=0 upu x0.5
+[e3] bank seed=0 upu x0.75
+[e3] bank seed=0 upu x1.0
+[e3] bank seed=0 upu x1.25
+[e3] bank seed=0 upu x1.5
+[e3] bank seed=1 nnpu x0.5
+[e3] bank seed=1 nnpu x0.75
+[e3] bank seed=1 nnpu x1.0
+[e3] bank seed=1 nnpu x1.25
+[e3] bank seed=1 nnpu x1.5
+[e3] bank seed=1 upu x0.5
+[e3] bank seed=1 upu x0.75
+[e3] bank seed=1 upu x1.0
+[e3] bank seed=1 upu x1.25
+[e3] bank seed=1 upu x1.5
+[e3] bank seed=2 nnpu x0.5
+[e3] bank seed=2 nnpu x0.75
+[e3] bank seed=2 nnpu x1.0
+[e3] bank seed=2 nnpu x1.25
+[e3] bank seed=2 nnpu x1.5
+[e3] bank seed=2 upu x0.5
+[e3] bank seed=2 upu x0.75
+[e3] bank seed=2 upu x1.0
+[e3] bank seed=2 upu x1.25
+[e3] bank seed=2 upu x1.5
+e3 done -> <REPOSITORY_ROOT>/experiments/results/e3_results.csv
+===== PHASE e4 09:42:16 =====
+[e4] breast sar_attr c=0.3 seed=0
+[e4] breast sar_attr c=0.3 seed=1
+[e4] breast sar_attr c=0.3 seed=2
+[e4] breast sar_attr c=0.5 seed=0
+[e4] breast sar_attr c=0.5 seed=1
+[e4] breast sar_attr c=0.5 seed=2
+[e4] breast sar_gap c=0.3 seed=0
+[e4] breast sar_gap c=0.3 seed=1
+[e4] breast sar_gap c=0.3 seed=2
+[e4] breast sar_gap c=0.5 seed=0
+[e4] breast sar_gap c=0.5 seed=1
+[e4] breast sar_gap c=0.5 seed=2
+[e4] spambase sar_attr c=0.3 seed=0
+[e4] spambase sar_attr c=0.3 seed=1
+[e4] spambase sar_attr c=0.3 seed=2
+[e4] spambase sar_attr c=0.5 seed=0
+[e4] spambase sar_attr c=0.5 seed=1
+[e4] spambase sar_attr c=0.5 seed=2
+[e4] spambase sar_gap c=0.3 seed=0
+[e4] spambase sar_gap c=0.3 seed=1
+[e4] spambase sar_gap c=0.3 seed=2
+[e4] spambase sar_gap c=0.5 seed=0
+[e4] spambase sar_gap c=0.5 seed=1
+[e4] spambase sar_gap c=0.5 seed=2
+[e4] mushroom sar_attr c=0.3 seed=0
+[e4] mushroom sar_attr c=0.3 seed=1
+[e4] mushroom sar_attr c=0.3 seed=2
+[e4] mushroom sar_attr c=0.5 seed=0
+[e4] mushroom sar_attr c=0.5 seed=1
+[e4] mushroom sar_attr c=0.5 seed=2
+[e4] mushroom sar_gap c=0.3 seed=0
+[e4] mushroom sar_gap c=0.3 seed=1
+[e4] mushroom sar_gap c=0.3 seed=2
+[e4] mushroom sar_gap c=0.5 seed=0
+[e4] mushroom sar_gap c=0.5 seed=1
+[e4] mushroom sar_gap c=0.5 seed=2
+[e4] adult sar_attr c=0.3 seed=0
+[e4] adult sar_attr c=0.3 seed=1
+[e4] adult sar_attr c=0.3 seed=2
+[e4] adult sar_attr c=0.5 seed=0
+[e4] adult sar_attr c=0.5 seed=1
+[e4] adult sar_attr c=0.5 seed=2
+[e4] adult sar_gap c=0.3 seed=0
+[e4] adult sar_gap c=0.3 seed=1
+[e4] adult sar_gap c=0.3 seed=2
+[e4] adult sar_gap c=0.5 seed=0
+[e4] adult sar_gap c=0.5 seed=1
+[e4] adult sar_gap c=0.5 seed=2
+[e4] bank sar_attr c=0.3 seed=0
+[e4] bank sar_attr c=0.3 seed=1
+[e4] bank sar_attr c=0.3 seed=2
+[e4] bank sar_attr c=0.5 seed=0
+[e4] bank sar_attr c=0.5 seed=1
+[e4] bank sar_attr c=0.5 seed=2
+[e4] bank sar_gap c=0.3 seed=0
+[e4] bank sar_gap c=0.3 seed=1
+[e4] bank sar_gap c=0.3 seed=2
+[e4] bank sar_gap c=0.5 seed=0
+[e4] bank sar_gap c=0.5 seed=1
+[e4] bank sar_gap c=0.5 seed=2
+e4 done -> <REPOSITORY_ROOT>/experiments/results/e4_results.csv
+===== PHASE p2 09:45:33 =====
+[p2] breast c=0.3 seed=0
+[p2] breast c=0.3 seed=1
+[p2] breast c=0.3 seed=2
+[p2] breast c=0.5 seed=0
+[p2] breast c=0.5 seed=1
+[p2] breast c=0.5 seed=2
+[p2] spambase c=0.3 seed=0
+[p2] spambase c=0.3 seed=1
+[p2] spambase c=0.3 seed=2
+[p2] spambase c=0.5 seed=0
+[p2] spambase c=0.5 seed=1
+[p2] spambase c=0.5 seed=2
+[p2] mushroom c=0.3 seed=0
+[p2] mushroom c=0.3 seed=1
+[p2] mushroom c=0.3 seed=2
+[p2] mushroom c=0.5 seed=0
+[p2] mushroom c=0.5 seed=1
+[p2] mushroom c=0.5 seed=2
+[p2] adult c=0.3 seed=0
+[p2] adult c=0.3 seed=1
+[p2] adult c=0.3 seed=2
+[p2] adult c=0.5 seed=0
+[p2] adult c=0.5 seed=1
+[p2] adult c=0.5 seed=2
+[p2] bank c=0.3 seed=0
+[p2] bank c=0.3 seed=1
+[p2] bank c=0.3 seed=2
+[p2] bank c=0.5 seed=0
+[p2] bank c=0.5 seed=1
+[p2] bank c=0.5 seed=2
+p2 done -> <REPOSITORY_ROOT>/experiments/results/p2_results.csv

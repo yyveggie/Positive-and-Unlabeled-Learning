@@ -1,0 +1,27 @@
+\begin{tabular}{lccccc}
+\toprule
+Method & BA & Rank & Worst BA & AUC & AP \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Deployable}} \\
+Weighted CE                      & \textbf{0.872} & \textbf{4.62} & 0.689 & 0.931 & 0.876 \\
+Elkan--Noto                      & 0.868 & 5.38 & 0.706 & \textbf{0.932} & 0.883 \\
+Balanced $P$-vs-$U$ (sigmoid)    & 0.865 & 5.71 & \textbf{0.724} & 0.920 & 0.870 \\
+BBE$\to$uPU                      & 0.864 & 6.10 & 0.708 & 0.917 & 0.863 \\
+BBE$\to$CVIR                     & 0.863 & 5.05 & 0.644 & 0.915 & 0.846 \\
+BBE$\to$ImbPU                    & 0.858 & 6.57 & 0.669 & 0.918 & 0.856 \\
+VPU (official)                   & 0.857 & 7.19 & 0.706 & 0.930 & \textbf{0.888} \\
+HolisticPU (official)            & 0.856 & 5.48 & 0.642 & 0.913 & 0.858 \\
+BBE$\to$nnPU                     & 0.853 & 8.14 & 0.657 & 0.913 & 0.849 \\
+BBE$\to$DC-PU                    & 0.852 & 8.29 & 0.659 & 0.913 & 0.848 \\
+$U$-as-negative                  & 0.846 & 8.48 & 0.713 & 0.930 & 0.884 \\
+BBE$\to$Dist-PU (official)       & 0.841 & 7.00 & 0.622 & 0.920 & 0.865 \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Reference: true prior $\alpha^{\ast}$ supplied}} \\
+CVIR                             & 0.880 & -- & 0.705 & 0.931 & 0.881 \\
+ImbPU                            & 0.878 & -- & 0.733 & 0.926 & 0.875 \\
+DC-PU                            & 0.876 & -- & 0.727 & 0.923 & 0.870 \\
+Dist-PU (official)               & 0.865 & -- & 0.677 & 0.926 & 0.877 \\
+nnPU                             & 0.858 & -- & 0.631 & 0.916 & 0.871 \\
+uPU                              & 0.836 & -- & 0.546 & 0.906 & 0.861 \\
+\bottomrule
+\end{tabular}

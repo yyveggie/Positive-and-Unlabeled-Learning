@@ -1,0 +1,70 @@
+===== PHASE ext 10:21:08 =====
+[ext] breast c=0.1 seed=0
+[ext] breast c=0.1 seed=1
+[ext] breast c=0.1 seed=2
+[ext] breast c=0.3 seed=0
+[ext] breast c=0.3 seed=1
+[ext] breast c=0.3 seed=2
+[ext] breast c=0.5 seed=0
+[ext] breast c=0.5 seed=1
+[ext] breast c=0.5 seed=2
+[ext] breast c=0.7 seed=0
+[ext] breast c=0.7 seed=1
+[ext] breast c=0.7 seed=2
+[ext] spambase c=0.1 seed=0
+[ext] spambase c=0.1 seed=1
+[ext] spambase c=0.1 seed=2
+[ext] spambase c=0.3 seed=0
+[ext] spambase c=0.3 seed=1
+[ext] spambase c=0.3 seed=2
+[ext] spambase c=0.5 seed=0
+[ext] spambase c=0.5 seed=1
+[ext] spambase c=0.5 seed=2
+[ext] spambase c=0.7 seed=0
+[ext] spambase c=0.7 seed=1
+[ext] spambase c=0.7 seed=2
+[ext] mushroom c=0.1 seed=0
+[ext] mushroom c=0.1 seed=1
+[ext] mushroom c=0.1 seed=2
+[ext] mushroom c=0.3 seed=0
+[ext] mushroom c=0.3 seed=1
+[ext] mushroom c=0.3 seed=2
+[ext] mushroom c=0.5 seed=0
+[ext] mushroom c=0.5 seed=1
+[ext] mushroom c=0.5 seed=2
+[ext] mushroom c=0.7 seed=0
+[ext] mushroom c=0.7 seed=1
+[ext] mushroom c=0.7 seed=2
+[ext] adult c=0.1 seed=0
+[ext] adult c=0.1 seed=1
+[ext] adult c=0.1 seed=2
+[ext] adult c=0.3 seed=0
+[ext] adult c=0.3 seed=1
+[ext] adult c=0.3 seed=2
+[ext] adult c=0.5 seed=0
+[ext] adult c=0.5 seed=1
+[ext] adult c=0.5 seed=2
+[ext] adult c=0.7 seed=0
+[ext] adult c=0.7 seed=1
+[ext] adult c=0.7 seed=2
+[ext] bank c=0.1 seed=0
+[ext] bank c=0.1 seed=1
+[ext] bank c=0.1 seed=2
+[ext] bank c=0.3 seed=0
+[ext] bank c=0.3 seed=1
+[ext] bank c=0.3 seed=2
+[ext] bank c=0.5 seed=0
+[ext] bank c=0.5 seed=1
+[ext] bank c=0.5 seed=2
+[ext] bank c=0.7 seed=0
+[ext] bank c=0.7 seed=1
+[ext] bank c=0.7 seed=2
+ext done -> <REPOSITORY_ROOT>/experiments/results/ext_results.csv
+===== PHASE mnist 10:25:04 =====
+[mnist] c=0.3 seed=0
+[mnist] c=0.3 seed=1
+[mnist] c=0.3 seed=2
+[mnist] c=0.5 seed=0
+[mnist] c=0.5 seed=1
+[mnist] c=0.5 seed=2
+mnist done -> <REPOSITORY_ROOT>/experiments/results/mnist_results.csv

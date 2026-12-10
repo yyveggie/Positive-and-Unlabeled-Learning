@@ -1,0 +1,78 @@
+[native] seed 0
+  seed 0: alpha 0.3284, c 0.5507, BBE alpha-hat 0.7279 (ratio 2.22)
+#### Label Distribution Loss ####
+ground truth P:
+[0. 1.]
+ground truth U:
+[0.67164179 0.32835821]
+#### Label Distribution Loss ####
+ground truth P:
+[0. 1.]
+ground truth U:
+[0.67164179 0.32835821]
+#### Label Distribution Loss ####
+ground truth P:
+[0. 1.]
+ground truth U:
+[0.67164179 0.32835821]
+#### Label Distribution Loss ####
+ground truth P:
+[0. 1.]
+ground truth U:
+[0.67164179 0.32835821]
+[native] seed 1
+  seed 1: alpha 0.3284, c 0.5601, BBE alpha-hat 0.7375 (ratio 2.25)
+#### Label Distribution Loss ####
+ground truth P:
+[0. 1.]
+ground truth U:
+[0.67164179 0.32835821]
+#### Label Distribution Loss ####
+ground truth P:
+[0. 1.]
+ground truth U:
+[0.67164179 0.32835821]
+#### Label Distribution Loss ####
+ground truth P:
+[0. 1.]
+ground truth U:
+[0.67164179 0.32835821]
+#### Label Distribution Loss ####
+ground truth P:
+[0. 1.]
+ground truth U:
+[0.67164179 0.32835821]
+[native] seed 2
+  seed 2: alpha 0.3284, c 0.5630, BBE alpha-hat 0.7362 (ratio 2.24)
+#### Label Distribution Loss ####
+ground truth P:
+[0. 1.]
+ground truth U:
+[0.67164179 0.32835821]
+#### Label Distribution Loss ####
+ground truth P:
+[0. 1.]
+ground truth U:
+[0.67164179 0.32835821]
+#### Label Distribution Loss ####
+ground truth P:
+[0. 1.]
+ground truth U:
+[0.67164179 0.32835821]
+#### Label Distribution Loss ####
+ground truth P:
+[0. 1.]
+ground truth U:
+[0.67164179 0.32835821]
+[native] SCAR test on the real labeling
+  SCAR test [ks] seed 0: p = 0.000, reject = 1, purity of P-hat = 0.726
+  SCAR test [ks] seed 1: p = 0.000, reject = 1, purity of P-hat = 0.726
+  SCAR test [ks] seed 2: p = 0.000, reject = 1, purity of P-hat = 0.726
+  SCAR test [nb_auc] seed 0: p = 0.000, reject = 1, purity of P-hat = 0.726
+  SCAR test [nb_auc] seed 1: p = 0.000, reject = 1, purity of P-hat = 0.726
+  SCAR test [nb_auc] seed 2: p = 0.000, reject = 1, purity of P-hat = 0.726
+  SCAR test [kl] seed 0: p = 0.000, reject = 1, purity of P-hat = 0.726
+  SCAR test [kl] seed 1: p = 0.000, reject = 1, purity of P-hat = 0.726
+  SCAR test [kl] seed 2: p = 0.000, reject = 1, purity of P-hat = 0.726
+  ground-truth check (labeled positives vs hidden positives): KS = 1.793 against a null mean of 0.501, p = 0.000
+done -> <REPOSITORY_ROOT>/experiments/results/native_results.csv

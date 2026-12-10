@@ -299,6 +299,33 @@
       "factors": {"dataset": ["debian", "swissprot"], "seed": [0, 1, 2, 3, 4], "method": ["uasn", "wce", "upu_bbe", "nnpu_bbe", "imbpu_bbe", "cvir_bbe", "vpu_off", "distpu_bbe_off", "holistic_off"]},
       "search_space": {"self_implemented": {"learning_rate": [0.01, 0.001], "weight_decay": [0.0, 0.0001]}, "official": "official_grids"},
       "fixed": {"epochs_self_implemented": 50, "cohort_protocol": "experiments/features/native_temporal/experiment_protocol.json", "cohort_provenance": "experiments/features/native_temporal/provenance.json", "prior": "BBE estimated separately on t0 train and t1 P/U validation sets", "selection": "Lee--Liu on t1 P/U only", "test": "first confirmations in the subsequent frozen interval"}
+    },
+    {
+      "id": "expanded_main",
+      "purpose": "Primary comparison: 12 deployable methods and 6 true-prior references on 21 datasets with a 24-configuration budget",
+      "runner": "experiments/src/run_expanded.py",
+      "command": "experiments/.venv/bin/python experiments/src/run_expanded.py --tracks main --workers 6",
+      "analysis": "experiments/src/summarize_expanded.py",
+      "analysis_plan": "experiments/statistical_analysis_plan.md, section 'Expanded deployable benchmark' (fixed 2026-12-08 before any run)",
+      "datasets_module": "experiments/src/expanded_data.py",
+      "training_module": "methods/pu_expanded.py (reproduces pu_lib and official_adapters exactly; reproducibility/tests/test_pu_expanded.py)",
+      "canonical_results": "experiments/results/expanded_results.csv",
+      "expected_rows": 181440,
+      "factors": {"dataset": ["breast", "spambase", "mushroom", "adult", "bank", "mnist", "cifar10", "news20", "covertype", "segment", "splice", "pageblocks", "grid", "avila", "fmnist", "landsat", "shuttle", "wine", "concrete", "usps", "letter"], "mechanism": ["scar"], "c": [0.1, 0.3, 0.5, 0.7], "seed": [0, 1, 2, 3, 4], "deployable": ["uasn", "wce", "en", "bpu_sig", "bbe_upu", "bbe_nnpu", "bbe_imbpu", "bbe_cvir", "bbe_dcpu", "vpu_off", "holistic_off", "bbe_distpu_off"], "oracle_reference": ["upu", "nnpu", "imbpu", "cvir", "dcpu", "distpu_off"]},
+      "search_space": {"self_implemented": {"learning_rate": [0.01, 0.001], "weight_decay": [0.0, 0.0001], "hidden": [32, 128], "checkpoint_epoch": [10, 25, 50]}, "vpu_off": {"grid": "official_grids.vpu_off", "width": [150, 600], "epoch_budget": [10, 25, 50]}, "distpu_off": {"grid": "official_grids.distpu_off", "hidden": [32, 128], "warm_and_pu_epochs": [12, 30, 60]}, "holistic_off": {"grid": "official_grids.holistic_off", "width_multiplier": [0.5, 2.0], "finetune_epochs": [6, 15, 30]}},
+      "selection": "Lee--Liu on the validation P/U split; PU-AUC, nnPU risk and estimated F1 with the cell's BBE prior recorded for sensitivity",
+      "fixed": {"max_rows": 8000, "batch_self_implemented": 512, "BBE_delta": 0.1}
+    },
+    {
+      "id": "expanded_prior",
+      "purpose": "Prior misspecification on the 21 datasets; tests the cost-ratio predictions T2 and T3",
+      "runner": "experiments/src/run_expanded.py",
+      "command": "experiments/.venv/bin/python experiments/src/run_expanded.py --tracks prior --workers 6",
+      "canonical_results": "experiments/results/expanded_prior_results.csv",
+      "expected_rows": 10500,
+      "factors": {"dataset": ["breast", "spambase", "mushroom", "adult", "bank", "mnist", "cifar10", "news20", "covertype", "segment", "splice", "pageblocks", "grid", "avila", "fmnist", "landsat", "shuttle", "wine", "concrete", "usps", "letter"], "c": [0.5], "seed": [0, 1, 2, 3, 4], "method": ["upu", "nnpu", "imbpu", "cvir", "dcpu"], "prior_multiplier": [0.5, 0.75, 1.0, 1.25, 1.5]},
+      "search_space": {"learning_rate": [0.01, 0.001], "weight_decay": [0.0, 0.0001]},
+      "fixed": {"epochs": 50, "hidden": 64}
     }
   ]
 }

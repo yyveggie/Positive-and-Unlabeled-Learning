@@ -1,0 +1,22 @@
+[tab] breast c=0.1 seed=0
+#### Label Distribution Loss ####
+ground truth P:
+[0. 1.]
+ground truth U:
+[0.62756598 0.37243402]
+#### Label Distribution Loss ####
+ground truth P:
+[0. 1.]
+ground truth U:
+[0.62756598 0.37243402]
+#### Label Distribution Loss ####
+ground truth P:
+[0. 1.]
+ground truth U:
+[0.62756598 0.37243402]
+#### Label Distribution Loss ####
+ground truth P:
+[0. 1.]
+ground truth U:
+[0.62756598 0.37243402]
+[tab] breast c=0.1 seed=1
